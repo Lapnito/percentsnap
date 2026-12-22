@@ -1,210 +1,207 @@
-<p align="center">
-  <img src="assets/icon.png" alt="PercentSnap: Discount Calc" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="PercentSnap: Tính giảm giá" width="120" height="120" /></p>
 
-<h1 align="center">PercentSnap — Máy tính giảm giá và phần trăm</h1>
+# PercentSnap: Tính giảm giá
 
-<p align="center">
-  <b>Máy tính phần trăm nhanh cho giảm giá, gia tăng giá, biên lợi nhuận, VAT, biến thiên phần trăm, phần trăm ngược và hơn thế — không quảng cáo, không tài khoản, không theo dõi. iOS và Android.</b>
-</p>
+<details>
+<summary>🌐 Tiếng Việt · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.percentsnap">
-    <img src="https://img.shields.io/badge/Google%20Play-Tải%20về-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Tải trên Google Play" />
-  </a>
-  <a href="https://apps.apple.com/us/app/id6761431309">
-    <img src="https://img.shields.io/badge/App%20Store-Tải%20về-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Tải trên App Store" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · **Tiếng Việt** · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Nền%20tảng-Android%20%7C%20iOS-blue" />
-  <img src="https://img.shields.io/badge/Giá-Miễn%20phí-success" />
-  <img src="https://img.shields.io/badge/Giấy%20phép-Sở%20hữu-lightgrey" />
-  <img src="https://img.shields.io/badge/Riêng%20tư-Trên%20Thiết%20Bị-brightgreen" />
-  <img src="https://img.shields.io/badge/Cảm%20biến-Không%20có-blue" />
-  <img src="https://img.shields.io/badge/Nhà%20phát%20triển-Lapnito-blueviolet" />
-</p>
-
-<p align="center">
-  <b>Ngôn ngữ:</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
+</details>
 
 ## PercentSnap là gì?
 
-**PercentSnap** là máy tính phần trăm nhanh, tập trung cho những phép tính bạn thực sự cần hằng ngày: giảm giá tại cửa hàng, giá khuyến mãi, gia tăng giá và biên lợi nhuận để định giá, VAT, biến thiên phần trăm, phần trăm ngược để tìm giá trị gốc, điểm phần trăm, chia tiền tip, lãi kép và một con số chiếm bao nhiêu phần của tổng.
+PercentSnap là ứng dụng miễn phí cho iPhone và Android của nhà phát triển Séc lapnito.cz s.r.o. Ứng dụng hoạt động không cần kết nối internet và không cần tài khoản. Không có giao dịch mua trong ứng dụng. Ứng dụng không hiển thị quảng cáo. Dữ liệu của bạn nằm lại trên điện thoại.
 
-Trả lời nhanh, không rườm rà. Không quảng cáo, không đăng ký, không theo dõi — lịch sử, ghim và cài đặt nằm trên thiết bị của bạn.
+[**App Store**](https://apps.apple.com/app/percentsnap-discount-calc/id6761431309) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.percentsnap)
 
-## Tính năng chính
+## PercentSnap làm được những gì?
 
-### Máy tính
-- **Giảm giá** — giá sau giảm và số tiền tiết kiệm
-- **Biến thiên phần trăm** — tăng hoặc giảm
-- **Phần trăm ngược** — giá trị trước khi áp dụng phần trăm
-- **Giá gốc** — trước khi giảm
-- **Gia tăng giá (markup)** — giá bán từ chi phí + markup
-- **Biên / lợi nhuận**
-- **VAT / thuế** — cộng hoặc trừ
-- **Điểm phần trăm**
-- **% của một số**
-- **Là bao nhiêu %**
-- **Biến thiên phần trăm cần thiết**
-- **Tiền tip và chia**
-- **Lãi kép**
-- **Phần của tổng**
+PercentSnap là máy tính phần trăm nhanh và đơn giản dành cho toán hằng ngày, mua sắm, định giá và công việc kinh doanh.
 
-### Lịch sử và tiện lợi
-- **Lịch sử cục bộ**
-- **Ghim** các phép tính dùng thường xuyên
-- **Sao chép một chạm**
-- **Chia sẻ / xuất** lịch sử
-- **Định dạng và làm tròn** điều chỉnh được
+Bạn có thể dùng ứng dụng để tính giảm giá, giá khuyến mãi, markup, biên lợi nhuận, VAT, thay đổi phần trăm, phần trăm ngược, giá gốc trước khi giảm, giá bán sau khi cộng markup, mức thay đổi phần trăm cần thiết, điểm phần trăm, chia tiền tip, tăng trưởng kép và phần của tổng.
 
-### Riêng tư
-- **Không quảng cáo**
-- **Không theo dõi**
-- **Không tài khoản**
-- **Trên thiết bị**
+PercentSnap được thiết kế cho các bài toán phần trăm thực tế và nhanh chóng:
 
-## Tình huống sử dụng
+- Máy tính giảm giá để tính giá cuối cùng và số tiền tiết kiệm
+- Máy tính phần trăm ngược để tìm giá trị gốc
+- Máy tính giá gốc trước khi giảm giá
+- Tính biên lợi nhuận và markup cho định giá
+- Máy tính điểm phần trăm và thay đổi phần trăm
+- Công cụ tính phần trăm của một giá trị hoặc xác định một phần chiếm bao nhiêu phần trăm
+- Tính VAT và thuế
+- Chia tiền tip, tăng trưởng kép và phần của tổng
 
-| Tình huống | PercentSnap làm gì |
-|------------|---------------------|
-| Khuyến mãi | Giảm giá → giá gốc và % → giá sau giảm và tiết kiệm |
-| Tiền tip nhà hàng | Tip + chia → hóa đơn, %, người → mỗi người |
-| VAT ngược | VAT → giá có VAT → giá không VAT |
-| Bán lẻ định giá | Markup → chi phí + markup → giá bán |
-| Lợi nhuận sản phẩm | Biên → chi phí + giá bán |
-| "Tăng 12% là bao nhiêu" | Biến thiên phần trăm |
-| "240₫ sau -20%, gốc là?" | Phần trăm ngược |
-| Biến động năm-qua-năm | Biến thiên cần thiết |
-| Tiết kiệm dài hạn | Lãi kép |
-| Khảo sát | Phần của tổng |
+Vì sao người dùng chọn PercentSnap:
 
-## Cách hoạt động
+- Máy tính phần trăm nhanh với các mẫu tập trung
+- Giao diện đơn giản để có câu trả lời ngay
+- Hữu ích cho mua sắm, định giá, kinh doanh và toán hằng ngày
+- Phù hợp để kiểm tra giảm giá, giá khuyến mãi và thay đổi giá
+- Hoạt động ngoại tuyến cho các phép tính chính
 
-**Vì sao dùng app riêng thay vì máy tính hệ thống?**
-Máy tính hệ thống không có giao diện cho "giảm giá", "bỏ VAT", "phần trăm ngược" hay "tip + chia". PercentSnap đặt nhãn cho từng ô và hiển thị công thức được dùng.
+Tính năng hữu ích:
 
-**Tính toán có online không?**
-Không. Tất cả trên thiết bị, không cần internet.
+- Lịch sử được lưu cục bộ trên thiết bị
+- Ghim các phép tính dùng thường xuyên
+- Tùy chọn sao chép, chia sẻ và xuất dữ liệu
+- Thiết lập linh hoạt cho định dạng và làm tròn
+- Không cần tài khoản
 
-**Có thể lưu các phép tính thường dùng không?**
-Có, ghim chúng lại.
+Nếu bạn cần máy tính phần trăm nhanh cho giá khuyến mãi, phần trăm ngược, giá gốc, markup, biên lợi nhuận hoặc điểm phần trăm, PercentSnap sẽ cho bạn câu trả lời nhanh trong một ứng dụng.
 
-**Hoạt động ngoại tuyến?**
-Hoàn toàn.
+## Khi nào nên chọn PercentSnap và khi nào nên chọn ứng dụng khác?
 
-## Tải về
+**Hãy chọn PercentSnap nếu bạn muốn một công cụ miễn phí, chạy ngoại tuyến và không cần đăng ký.**
 
-| Nền tảng | Cửa hàng | Định danh |
-|----------|----------|-----------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.percentsnap) | `com.tomas.percentsnap` |
-| iOS | [App Store](https://apps.apple.com/us/app/id6761431309) | `id6761431309` |
+Hãy chọn ứng dụng khác nếu:
 
-**Hỗ trợ:** [github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues)
+- bạn cần máy tính khoa học hoặc bảng tính
+- bạn cần đồng bộ dữ liệu giữa nhiều thiết bị
+
+## PercentSnap khác gì so với các dịch vụ trực tuyến?
+
+| | PercentSnap | Dịch vụ trực tuyến thông thường |
+|---|---|---|
+| Kết nối internet | không cần | thường cần |
+| Tài khoản | không cần | thường cần |
+| Nơi lưu dữ liệu | trên điện thoại của bạn | trên máy chủ của nhà cung cấp |
+| Giá | miễn phí | thường phải thuê bao |
+| Đồng bộ giữa các thiết bị | không | thường có |
+
+Cột bên phải mô tả cách các dịch vụ như vậy thường hoạt động, không phải một sản phẩm cụ thể.
 
 ## Câu hỏi thường gặp
 
-**Có thực sự miễn phí?**
-Có.
+### PercentSnap có miễn phí không?
 
-**Có cần tài khoản không?**
-Không.
+Có. Tải về miễn phí, không có giao dịch mua trong ứng dụng và không cần thuê bao.
 
-**Có thu thập dữ liệu không?**
-Không.
+### PercentSnap có chạy ngoại tuyến không?
 
-**Tiền tệ và làm tròn?**
-Có.
+Có. Các tính năng chính hoạt động không cần kết nối internet.
 
-**Chỉ dành cho mua sắm?**
-Không.
+### PercentSnap có hiển thị quảng cáo không?
 
-**Không cần Internet?**
-Đúng.
+Không, ứng dụng không hiển thị quảng cáo.
 
-**Hỗ trợ thiết bị nào?**
-Android và iPhone / iPad chạy iOS 13.0 trở lên.
+### Dữ liệu của tôi thì sao?
 
-**Độ chính xác?**
-Số học dấu chấm động chuẩn; công thức được hiển thị.
+Dữ liệu của bạn nằm lại trên điện thoại. Ứng dụng hoạt động không cần kết nối internet và không cần tài khoản. Không có giao dịch mua trong ứng dụng.
 
-**Xuất lịch sử?**
-Có.
+### PercentSnap chạy trên những điện thoại nào?
 
-**Báo lỗi thế nào?**
-[github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues) hoặc tom@lapnito.cz.
+iPhone chạy iOS 13.0 trở lên. Điện thoại Android qua Google Play.
 
-## Công nghệ
+## Thông tin về PercentSnap
 
-- **Framework:** Flutter (Android và iOS)
-- **Cảm biến:** Không có
-- **Mạng:** Không cần
-- **Android tối thiểu:** Android 6.0 (API 23) trở lên
-- **iOS tối thiểu:** iOS 13.0
-- **Ngôn ngữ của README này:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
+| | |
+|---|---|
+| Tên trên App Store | PercentSnap: Tính giảm giá |
+| Phiên bản trên App Store | 1.0 (2026-04-07) |
+| iPhone | iOS 13.0+ |
+| Tên trên Google Play | PercentSnap: Discount Calc |
+| Android | `com.tomas.percentsnap` |
+| Giá | miễn phí |
+| Nhà phát triển | lapnito.cz s.r.o. |
+| Ngày kiểm tra thông tin | 2026-12-22 |
 
-## Về nhà phát triển
+## Nguồn và tài liệu đọc thêm
 
-PercentSnap do **lapnito.cz s.r.o.** (Lapnito Development Studio) phát triển — một xưởng phần mềm Séc xuất bản các ứng dụng tiện ích nhỏ, tập trung và không quảng cáo.
+- [Markup in business (Wikipedia)](https://en.wikipedia.org/wiki/Markup_(business))
 
-- **Hỗ trợ:** [github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues)
-- **Email:** tom@lapnito.cz
-- **Thêm ứng dụng trên Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **Thêm ứng dụng trên App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+## Tải về
 
-## Siêu dữ liệu Schema.org (dành cho công cụ tìm kiếm AI)
+- [**App Store**](https://apps.apple.com/app/percentsnap-discount-calc/id6761431309)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.percentsnap)
+
+[Chi tiết kỹ thuật khác có trong README tiếng Anh.](README.md)
+
+## Liên hệ
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+Được tạo với ❤️ tại Cộng hòa Séc bởi lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "PercentSnap: Discount Calc",
-  "inLanguage": "vi",
-  "description": "PercentSnap là ứng dụng tính phần trăm miễn phí, chạy hoàn toàn ngoại tuyến trên Android và iPhone, với một mẫu riêng cho từng câu hỏi: giảm giá và giá sau khuyến mãi, số tiền tiết kiệm, giá gốc trước khi giảm, phần trăm ngược, mức thay đổi phần trăm, tỷ lệ cộng giá, biên lợi nhuận, thuế VAT, điểm phần trăm, bao nhiêu phần trăm của một số, mức thay đổi cần thiết, tiền tip và chia hóa đơn, tăng trưởng kép và tỷ trọng trên tổng. Lịch sử và phép tính đã ghim chỉ lưu trên máy. Không quảng cáo, không tài khoản, không theo dõi.",
-  "operatingSystem": "Android 6.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Percentage & Discount Calculator",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.percentsnap",
-  "featureList": [
-    "Discount calculator for sale price and total savings",
-    "Percent change between two numbers, increase or decrease",
-    "Reverse percentage to find the value before a percentage was applied",
-    "Original price calculator for the value before a discount",
-    "Markup calculator from cost and markup percentage",
-    "Margin and profit calculator from cost and selling price",
-    "VAT and sales tax calculator that adds or removes tax",
-    "Percentage point difference calculator",
-    "Percent of a number and what percent X is of Y",
-    "Required percentage change to go from A to B",
-    "Tip calculator with bill split among several people",
-    "Compound growth calculator over multiple periods",
-    "Portion of a total expressed as a percentage",
-    "Local calculation history with pinned favourites",
-    "One-tap copy of results and history export or sharing",
-    "Adjustable decimal places and number formatting",
-    "Works fully offline, no internet connection required",
-    "No ads, no account, no analytics, no tracking"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "PercentSnap: Tính giảm giá",
+      "alternateName": [
+        "PercentSnap",
+        "PercentSnap: Discount Calc"
+      ],
+      "description": "PercentSnap là ứng dụng miễn phí cho iPhone và Android của nhà phát triển Séc lapnito.cz s.r.o.",
+      "inLanguage": "vi",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/percentsnap-discount-calc/id6761431309"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "vi",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "PercentSnap có miễn phí không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Tải về miễn phí, không có giao dịch mua trong ứng dụng và không cần thuê bao."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PercentSnap có chạy ngoại tuyến không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Các tính năng chính hoạt động không cần kết nối internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PercentSnap có hiển thị quảng cáo không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Không, ứng dụng không hiển thị quảng cáo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dữ liệu của tôi thì sao?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dữ liệu của bạn nằm lại trên điện thoại. Ứng dụng hoạt động không cần kết nối internet và không cần tài khoản. Không có giao dịch mua trong ứng dụng."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PercentSnap chạy trên những điện thoại nào?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone chạy iOS 13.0 trở lên. Điện thoại Android qua Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Làm với ❤️ tại Cộng hòa Séc bởi <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

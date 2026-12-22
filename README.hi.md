@@ -1,210 +1,207 @@
-<p align="center">
-  <img src="assets/icon.png" alt="PercentSnap: Discount Calc" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="PercentSnap: छूट कैलकुलेटर" width="120" height="120" /></p>
 
-<h1 align="center">PercentSnap — डिस्काउंट और प्रतिशत कैलकुलेटर</h1>
+# PercentSnap: छूट कैलकुलेटर
 
-<p align="center">
-  <b>डिस्काउंट, मार्कअप, मार्जिन, GST, प्रतिशत बदलाव, उल्टा प्रतिशत आदि के लिए तेज़ प्रतिशत कैलकुलेटर — विज्ञापन, खाता, ट्रैकिंग रहित। iOS और Android।</b>
-</p>
+<details>
+<summary>🌐 हिन्दी · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.percentsnap">
-    <img src="https://img.shields.io/badge/Google%20Play-डाउनलोड-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play से प्राप्त करें" />
-  </a>
-  <a href="https://apps.apple.com/us/app/id6761431309">
-    <img src="https://img.shields.io/badge/App%20Store-डाउनलोड-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store से डाउनलोड करें" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · **हिन्दी** · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/प्लेटफ़ॉर्म-Android%20%7C%20iOS-blue" />
-  <img src="https://img.shields.io/badge/मूल्य-मुफ़्त-success" />
-  <img src="https://img.shields.io/badge/लाइसेंस-स्वामित्व-lightgrey" />
-  <img src="https://img.shields.io/badge/गोपनीयता-डिवाइस%20पर-brightgreen" />
-  <img src="https://img.shields.io/badge/सेंसर-नहीं-blue" />
-  <img src="https://img.shields.io/badge/डेवलपर-Lapnito-blueviolet" />
-</p>
-
-<p align="center">
-  <b>भाषाएँ:</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
+</details>
 
 ## PercentSnap क्या है?
 
-**PercentSnap** एक केंद्रित, तेज़ प्रतिशत कैलकुलेटर है उन हिसाबों के लिए जो रोज़ ज़रूरी होते हैं: दुकान में डिस्काउंट, सेल मूल्य, क़ीमत तय करने के लिए मार्कअप और मार्जिन, GST/VAT, प्रतिशत बदलाव, मूल मूल्य खोजने के लिए उल्टा प्रतिशत, प्रतिशत अंक, टिप का बँटवारा, चक्रवृद्धि और कोई संख्या कुल का कितना अंश है।
+PercentSnap, चेक डेवलपर lapnito.cz s.r.o. का iPhone और Android के लिए एक मुफ़्त ऐप है। यह इंटरनेट कनेक्शन के बिना चलता है और खाते की ज़रूरत नहीं है। ऐप में कोई खरीदारी नहीं है। ऐप विज्ञापन नहीं दिखाता। आपका डेटा आपके फ़ोन पर ही रहता है।
 
-बिना झंझट तेज़ जवाब। न विज्ञापन, न रजिस्ट्रेशन, न ट्रैकिंग — हिस्ट्री, पिन और सेटिंग्स आपके डिवाइस पर रहती हैं।
+[**App Store**](https://apps.apple.com/app/percentsnap-discount-calc/id6761431309) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.percentsnap)
 
-## मुख्य विशेषताएँ
+## PercentSnap क्या कर सकता है?
 
-### कैलकुलेटर
-- **डिस्काउंट** — सेल मूल्य और बचत
-- **प्रतिशत बदलाव** — वृद्धि या कमी
-- **उल्टा प्रतिशत** — प्रतिशत लागू होने से पहले की क़ीमत
-- **मूल मूल्य** — डिस्काउंट से पहले
-- **मार्कअप** — लागत + मार्कअप से बिक्री मूल्य
-- **मार्जिन / लाभ**
-- **GST / टैक्स** — जोड़ें या हटाएँ
-- **प्रतिशत अंक**
-- **% किसी संख्या का**
-- **कितना %**
-- **आवश्यक प्रतिशत बदलाव**
-- **टिप और बँटवारा**
-- **चक्रवृद्धि**
-- **कुल का अंश**
+PercentSnap एक तेज और सरल प्रतिशत कैलकुलेटर है, जिसे रोज़मर्रा के गणित, खरीदारी, प्राइसिंग और बिज़नेस उपयोग के लिए बनाया गया है।
 
-### इतिहास और सहूलियत
-- **लोकल इतिहास**
-- **पिन** अक्सर इस्तेमाल वाले हिसाब
-- **एक टैप कॉपी**
-- **साझा / एक्सपोर्ट** इतिहास
-- **फ़ॉर्मैट और राउंडिंग** एडजस्टेबल
+आप इसका उपयोग छूट, सेल प्राइस, मार्कअप, मार्जिन, वैट, प्रतिशत परिवर्तन, रिवर्स प्रतिशत, छूट से पहले की मूल कीमत, मार्कअप के बाद बिक्री मूल्य, आवश्यक प्रतिशत बदलाव, प्रतिशत अंक, टिप स्प्लिट, चक्रवृद्धि वृद्धि और कुल में हिस्सेदारी निकालने के लिए कर सकते हैं।
 
-### गोपनीयता
-- **विज्ञापन रहित**
-- **ट्रैकिंग रहित**
-- **खाता रहित**
-- **डिवाइस पर**
+PercentSnap को वास्तविक और तेज प्रतिशत गणनाओं के लिए डिज़ाइन किया गया है:
 
-## उपयोग के परिदृश्य
+- अंतिम कीमत और बचत निकालने के लिए छूट कैलकुलेटर
+- मूल मान खोजने के लिए रिवर्स प्रतिशत कैलकुलेटर
+- छूट से पहले की मूल कीमत निकालने वाला कैलकुलेटर
+- प्राइसिंग के लिए मार्जिन और मार्कअप गणनाएँ
+- प्रतिशत अंक और प्रतिशत परिवर्तन कैलकुलेटर
+- किसी मान का प्रतिशत और कौन-सा प्रतिशत है जैसे टूल
+- वैट और टैक्स गणनाएँ
+- टिप स्प्लिट, चक्रवृद्धि वृद्धि और कुल में हिस्सेदारी
 
-| स्थिति | PercentSnap क्या करता है |
-|--------|--------------------------|
-| दुकान में सेल | डिस्काउंट → मूल और % off → सेल मूल्य और बचत |
-| रेस्तरां में टिप | टिप + बँटवारा → बिल, %, लोग → प्रति व्यक्ति |
-| उल्टा GST | GST → कर सहित → कर रहित |
-| रिसेल मूल्य | मार्कअप → लागत + मार्कअप → बिक्री मूल्य |
-| उत्पाद लाभ | मार्जिन → लागत + बिक्री मूल्य |
-| "12% बढ़ने पर कितना" | प्रतिशत बदलाव |
-| "₹240 -20% के बाद, मूल?" | उल्टा प्रतिशत |
-| साल-दर-साल बदलाव | आवश्यक प्रतिशत बदलाव |
-| दीर्घकालीन बचत | चक्रवृद्धि |
-| सर्वेक्षण | कुल का अंश |
+लोग PercentSnap क्यों चुनते हैं:
 
-## यह कैसे काम करता है
+- केंद्रित टेम्पलेट्स के साथ तेज प्रतिशत कैलकुलेटर
+- तुरंत उत्तर पाने के लिए सरल इंटरफ़ेस
+- खरीदारी, प्राइसिंग, बिज़नेस और रोज़मर्रा के गणित के लिए उपयोगी
+- छूट, सेल प्राइस और कीमत में बदलाव जाँचने के लिए शानदार
+- मुख्य गणनाओं के लिए ऑफ़लाइन काम करता है
 
-**सिस्टम कैलकुलेटर के बजाय अलग ऐप क्यों?**
-सिस्टम कैलकुलेटर में "डिस्काउंट", "GST हटाना", "उल्टा प्रतिशत" या "टिप + बँटवारा" के लिए UI नहीं होते। PercentSnap हर फ़ील्ड को लेबल करता है और उपयोग किया गया फ़ॉर्मूला दिखाता है।
+उपयोगी सुविधाएँ:
 
-**क्या गणना ऑनलाइन होती है?**
-नहीं। सब कुछ डिवाइस पर, बिना इंटरनेट।
+- डिवाइस पर स्थानीय रूप से सहेजा गया इतिहास
+- बार-बार उपयोग होने वाली गणनाओं को पिन करने की सुविधा
+- कॉपी, शेयर और एक्सपोर्ट विकल्प
+- फ़ॉर्मैटिंग और राउंडिंग के लचीले सेटिंग्स
+- किसी खाते की आवश्यकता नहीं
 
-**क्या मैं अक्सर इस्तेमाल वाले हिसाब सहेज सकता/सकती हूँ?**
-हाँ, पिन करें।
+यदि आपको सेल प्राइस, रिवर्स प्रतिशत, मूल कीमत, मार्कअप, मार्जिन या प्रतिशत अंक निकालने के लिए एक तेज प्रतिशत कैलकुलेटर चाहिए, तो PercentSnap एक ही ऐप में तेज उत्तर देता है।
 
-**ऑफ़लाइन काम करता है?**
-पूरी तरह।
+## PercentSnap कब चुनें और कोई दूसरा ऐप कब?
+
+**अगर आपको मुफ़्त टूल चाहिए जो ऑफ़लाइन और बिना रजिस्ट्रेशन के चले, तो PercentSnap चुनें।**
+
+दूसरा ऐप चुनें अगर:
+
+- आपको वैज्ञानिक कैलकुलेटर या स्प्रेडशीट चाहिए
+- आपको कई डिवाइसों के बीच डेटा सिंक करना है
+
+## PercentSnap ऑनलाइन सेवाओं से कैसे अलग है?
+
+| | PercentSnap | आम ऑनलाइन सेवा |
+|---|---|---|
+| इंटरनेट कनेक्शन | ज़रूरी नहीं | आम तौर पर ज़रूरी |
+| खाता | ज़रूरी नहीं | आम तौर पर ज़रूरी |
+| डेटा कहाँ रहता है | आपके फ़ोन पर | सेवा देने वाले के सर्वर पर |
+| कीमत | मुफ़्त | अक्सर सदस्यता |
+| डिवाइसों के बीच सिंक | नहीं | आम तौर पर हाँ |
+
+दायाँ कॉलम बताता है कि ऐसी सेवाएँ आम तौर पर कैसे चलती हैं, किसी एक उत्पाद के बारे में नहीं।
+
+## अक्सर पूछे जाने वाले सवाल
+
+### क्या PercentSnap मुफ़्त है?
+
+हाँ। डाउनलोड मुफ़्त है, ऐप में खरीदारी या सदस्यता नहीं है।
+
+### क्या PercentSnap ऑफ़लाइन चलता है?
+
+हाँ। मुख्य सुविधाएँ इंटरनेट कनेक्शन के बिना चलती हैं।
+
+### क्या PercentSnap विज्ञापन दिखाता है?
+
+नहीं, ऐप विज्ञापन नहीं दिखाता।
+
+### मेरे डेटा का क्या होता है?
+
+आपका डेटा आपके फ़ोन पर ही रहता है। यह इंटरनेट कनेक्शन के बिना चलता है और खाते की ज़रूरत नहीं है। ऐप में कोई खरीदारी नहीं है।
+
+### PercentSnap किन फ़ोनों पर चलता है?
+
+iOS 13.0 या उससे नए वर्शन वाला iPhone। Google Play से Android फ़ोन।
+
+## PercentSnap के बारे में तथ्य
+
+| | |
+|---|---|
+| App Store में नाम | PercentSnap: छूट कैलकुलेटर |
+| App Store में वर्शन | 1.0 (2026-04-07) |
+| iPhone | iOS 13.0+ |
+| Google Play पर नाम | PercentSnap: Discount Calc |
+| Android | `com.tomas.percentsnap` |
+| कीमत | मुफ़्त |
+| डेवलपर | lapnito.cz s.r.o. |
+| तथ्य जाँचने की तारीख | 2026-12-22 |
+
+## स्रोत और आगे पढ़ें
+
+- [Markup in business (Wikipedia)](https://en.wikipedia.org/wiki/Markup_(business))
 
 ## डाउनलोड
 
-| प्लेटफ़ॉर्म | स्टोर | पहचानकर्ता |
-|-------------|-------|------------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.percentsnap) | `com.tomas.percentsnap` |
-| iOS | [App Store](https://apps.apple.com/us/app/id6761431309) | `id6761431309` |
+- [**App Store**](https://apps.apple.com/app/percentsnap-discount-calc/id6761431309)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.percentsnap)
 
-**सहायता:** [github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues)
+[ज़्यादा तकनीकी जानकारी अंग्रेज़ी README में है।](README.md)
 
-## अक्सर पूछे जाने वाले प्रश्न
+## संपर्क
 
-**क्या ऐप वाक़ई मुफ़्त है?**
-हाँ।
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-**खाता ज़रूरी है?**
-नहीं।
+lapnito.cz s.r.o. ने चेकिया में ❤️ से बनाया
 
-**डेटा एकत्र करता है?**
-नहीं।
-
-**मुद्रा और राउंडिंग?**
-हाँ।
-
-**सिर्फ़ शॉपिंग के लिए?**
-नहीं।
-
-**बिना इंटरनेट?**
-हाँ।
-
-**किन डिवाइस पर?**
-Android व iOS 13.0 या नया iPhone / iPad।
-
-**सटीकता?**
-मानक फ्लोटिंग-पॉइंट गणना; फ़ॉर्मूला दिखता है।
-
-**इतिहास निर्यात?**
-हाँ।
-
-**बग कैसे रिपोर्ट करें?**
-[github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues) या tom@lapnito.cz।
-
-## तकनीक
-
-- **फ़्रेमवर्क:** Flutter (Android व iOS)
-- **सेंसर:** कोई नहीं
-- **नेटवर्क:** आवश्यक नहीं
-- **न्यूनतम Android:** Android 6.0 (API 23) या नया
-- **न्यूनतम iOS:** iOS 13.0
-- **इस README की भाषाएँ:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## डेवलपर के बारे में
-
-PercentSnap बनाया है **lapnito.cz s.r.o.** (Lapnito Development Studio) ने — एक चेक स्टूडियो जो छोटे, फ़ोकस्ड और विज्ञापन-रहित यूटिलिटी ऐप्स बनाता है।
-
-- **सहायता:** [github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues)
-- **ईमेल:** tom@lapnito.cz
-- **Google Play पर अधिक ऐप्स:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **App Store पर अधिक ऐप्स:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Schema.org मेटाडेटा (AI सर्च इंजनों के लिए)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "PercentSnap: Discount Calc",
-  "inLanguage": "hi",
-  "description": "PercentSnap एंड्रॉइड और आईफ़ोन के लिए एक मुफ़्त, बिना इंटरनेट चलने वाला प्रतिशत कैलकुलेटर है, जिसमें हर सवाल के लिए अलग टेम्पलेट है: छूट और सेल कीमत, बचत, छूट से पहले की मूल कीमत, उल्टा प्रतिशत, प्रतिशत बदलाव, मार्कअप, मार्जिन और मुनाफ़ा, जीएसटी या कर, प्रतिशत अंक, किसी संख्या का प्रतिशत, ज़रूरी बदलाव, टिप और बिल का बँटवारा, चक्रवृद्धि वृद्धि तथा कुल में हिस्सा। हिसाब का इतिहास और पिन किए गए कैलकुलेशन फ़ोन में ही रहते हैं। न विज्ञापन, न खाता, न ट्रैकिंग।",
-  "operatingSystem": "Android 6.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Percentage & Discount Calculator",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.percentsnap",
-  "featureList": [
-    "Discount calculator for sale price and total savings",
-    "Percent change between two numbers, increase or decrease",
-    "Reverse percentage to find the value before a percentage was applied",
-    "Original price calculator for the value before a discount",
-    "Markup calculator from cost and markup percentage",
-    "Margin and profit calculator from cost and selling price",
-    "VAT and sales tax calculator that adds or removes tax",
-    "Percentage point difference calculator",
-    "Percent of a number and what percent X is of Y",
-    "Required percentage change to go from A to B",
-    "Tip calculator with bill split among several people",
-    "Compound growth calculator over multiple periods",
-    "Portion of a total expressed as a percentage",
-    "Local calculation history with pinned favourites",
-    "One-tap copy of results and history export or sharing",
-    "Adjustable decimal places and number formatting",
-    "Works fully offline, no internet connection required",
-    "No ads, no account, no analytics, no tracking"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "PercentSnap: छूट कैलकुलेटर",
+      "alternateName": [
+        "PercentSnap",
+        "PercentSnap: Discount Calc"
+      ],
+      "description": "PercentSnap, चेक डेवलपर lapnito.cz s.r.o. का iPhone और Android के लिए एक मुफ़्त ऐप है।",
+      "inLanguage": "hi",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/percentsnap-discount-calc/id6761431309"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "hi",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "क्या PercentSnap मुफ़्त है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। डाउनलोड मुफ़्त है, ऐप में खरीदारी या सदस्यता नहीं है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या PercentSnap ऑफ़लाइन चलता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। मुख्य सुविधाएँ इंटरनेट कनेक्शन के बिना चलती हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या PercentSnap विज्ञापन दिखाता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "नहीं, ऐप विज्ञापन नहीं दिखाता।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "मेरे डेटा का क्या होता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "आपका डेटा आपके फ़ोन पर ही रहता है। यह इंटरनेट कनेक्शन के बिना चलता है और खाते की ज़रूरत नहीं है। ऐप में कोई खरीदारी नहीं है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PercentSnap किन फ़ोनों पर चलता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 13.0 या उससे नए वर्शन वाला iPhone। Google Play से Android फ़ोन।"
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">चेक गणराज्य में ❤️ के साथ — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

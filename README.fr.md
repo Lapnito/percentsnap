@@ -1,210 +1,244 @@
-<p align="center">
-  <img src="assets/icon.png" alt="PercentSnap: Discount Calc" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="PercentSnap: Discount Calc" width="120" height="120" /></p>
 
-<h1 align="center">PercentSnap — Calculatrice Remise & Pourcentage</h1>
+# PercentSnap: Discount Calc
 
-<p align="center">
-  <b>Calculatrice de pourcentage rapide pour remises, marge commerciale, marge bénéficiaire, TVA, variation en %, pourcentage inverse, etc. — sans pub, sans compte, sans pistage. iOS et Android.</b>
-</p>
+<details>
+<summary>🌐 Français · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.percentsnap">
-    <img src="https://img.shields.io/badge/Google%20Play-Télécharger-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Disponible sur Google Play" />
-  </a>
-  <a href="https://apps.apple.com/us/app/id6761431309">
-    <img src="https://img.shields.io/badge/App%20Store-Télécharger-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Télécharger sur l'App Store" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **Français** · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Plateforme-Android%20%7C%20iOS-blue" />
-  <img src="https://img.shields.io/badge/Prix-Gratuit-success" />
-  <img src="https://img.shields.io/badge/Licence-Propriétaire-lightgrey" />
-  <img src="https://img.shields.io/badge/Confidentialité-Sur%20Appareil-brightgreen" />
-  <img src="https://img.shields.io/badge/Capteurs-Aucun-blue" />
-  <img src="https://img.shields.io/badge/Développeur-Lapnito-blueviolet" />
-</p>
-
-<p align="center">
-  <b>Langues :</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
+</details>
 
 ## Qu'est-ce que PercentSnap ?
 
-**PercentSnap** est une calculatrice de pourcentage rapide et ciblée pour les calculs de la vraie vie : remises en magasin, prix soldés, marge commerciale et marge bénéficiaire pour fixer les prix, TVA, variation en %, pourcentage inverse pour retrouver une valeur d'origine, points de pourcentage, partage du pourboire, croissance composée et part d'un total.
+PercentSnap est une application gratuite pour iPhone et Android, créée par le développeur tchèque lapnito.cz s.r.o. Elle fonctionne sans connexion Internet et sans compte. Il n'y a aucun achat intégré. L'application n'affiche aucune publicité. Vos données restent sur votre téléphone.
 
-Des réponses rapides sans bruit. Pas de pub, pas d'inscription, pas de pistage — historique, épingles et réglages restent sur votre appareil.
+[**App Store**](https://apps.apple.com/app/percentsnap-discount-calc/id6761431309) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.percentsnap)
 
-## Fonctionnalités principales
+## Que peut faire PercentSnap ?
 
-### Calculatrices
-- **Remise** — prix soldé et économies
-- **Variation en %** — hausse ou baisse entre deux nombres
-- **Pourcentage inverse** — valeur d'origine avant un pourcentage
-- **Prix d'origine** — avant une remise
-- **Marge commerciale** — prix de vente à partir du coût et de la marge
-- **Marge / bénéfice** — marge et bénéfice
-- **TVA / taxe** — ajouter ou retirer
-- **Points de pourcentage** — différence en p.p.
-- **% d'un nombre** — combien font X% de Y
-- **Quel %** — X est quel % de Y
-- **Variation requise** — % nécessaire pour passer de A à B
-- **Pourboire & partage**
-- **Croissance composée**
-- **Part d'un total**
+PercentSnap est une calculatrice de pourcentage rapide et simple d'utilisation pour vos calculs quotidiens, vos achats, la tarification et votre activité professionnelle.
 
-### Historique et confort
-- **Historique local**
-- **Épingler** les calculs fréquents
-- **Copier** d'un toucher
-- **Partager / exporter** l'historique
-- **Format et arrondi** ajustables
+Utilisez-la pour calculer les remises, les prix soldés, les majorations, les marges, la TVA, les taxes, les variations en pourcentage, les pourcentages inversés, le prix initial avant remise, le prix de vente après majoration, la variation en pourcentage requise, les points de pourcentage, le partage des pourboires, les intérêts composés et les parts du total.
 
-### Confidentialité
-- **Sans pub**
-- **Sans pistage**
-- **Sans compte**
-- **Sur l'appareil**
+PercentSnap est conçu pour des réponses rapides et claires :
 
-## Cas d'usage
+- Calculateur de réduction pour les prix soldés et les économies
+- Calculateur de variation en pourcentage pour les augmentations et les diminutions
+- Calculateur de pourcentage inverse pour retrouver la valeur initiale
+- Calculateur de prix initial avant réduction
+- Calculateur de marge brute pour la tarification
+- Calculateur de TVA et de taxes
+- Calculateur de pourcentage
+- Calculateur de pourcentage d'un nombre
+- Calculateur de pourcentage
+- Calculateur de variation en pourcentage requise
+- Calculateur de pourboire et de partage
+- Calculateur de croissance composée
+- Calculateur de part d'un total
 
-| Scénario | Ce que fait PercentSnap |
-|----------|--------------------------|
-| Soldes en magasin | Remise → prix initial et % off → prix final et économies |
-| Pourboire au resto | Pourboire & partage → addition, %, personnes → par personne |
-| TVA inversée | TVA → prix TTC → prix HT |
-| Prix de revente | Marge commerciale → coût + marge → prix de vente |
-| Bénéfice | Marge → coût + prix vente → marge et bénéfice |
-| « Combien si +12% ? » | Variation en % |
-| « 240 € après -20%, c'était combien ? » | Pourcentage inverse |
-| Variation annuelle | Variation requise |
-| Épargne | Croissance composée |
-| Sondages | Part d'un total |
+### Pourquoi utiliser PercentSnap ?
 
-## Comment ça marche
+- Rapide et facile à utiliser
+- Modèles de calculateurs clairs pour les problèmes de pourcentage courants
+- Idéal pour les achats, la tarification, les affaires et les calculs du quotidien
 
-**Pourquoi une app dédiée plutôt que la calculatrice système ?**
-La calculatrice système n'a pas d'UI dédiée à « remise », « TVA retirée », « pourcentage inverse » ou « pourboire & partage ». PercentSnap nomme chaque champ et affiche la formule utilisée.
+- Utile pour les prix soldés, la vérification des réductions et la comparaison des prix
 
-**Calculs en ligne ?**
-Non. Tout sur l'appareil, sans Internet.
+- Fonctionne bien pour les calculs de marge brute et de taux de marge
+- Conçu pour un fonctionnement hors ligne pour des calculs rapides à tout moment
 
-**Sauvegarder des calculs fréquents ?**
-Oui, en les épinglant.
+Conçu pour les tâches de pourcentage concrètes :
 
-**Hors ligne ?**
-Totalement.
+- Trouver le prix soldé après réduction
+- Vérifier le montant des économies réalisées
+- Calculer le prix initial avant réduction
+- Calculer l'augmentation ou la diminution en pourcentage
+- Comparer les anciens et les nouveaux pourcentages Points
+
+- Calculer le prix de vente à partir du coût et de la marge
+- Calculer la marge et le profit
+- Calculer la TVA ou les taxes à ajouter/retirer
+- Diviser une addition avec pourboire
+
+- Suivre la croissance annuelle composée
+
+- Trouver une partie en pourcentage du total
+
+Fonctionnalités utiles :
+
+- Enregistrer l’historique des calculs localement
+
+- Épingler les calculs fréquemment utilisés
+
+- Copier rapidement les résultats
+
+- Partager ou exporter l’historique à la demande
+
+- Paramètres de formatage et d’arrondi personnalisables
+
+Conception respectueuse de la vie privée :
+
+- Sans publicité
+
+- Aucun suivi
+- Aucun compte requis
+
+- Votre historique de calculs, vos épingles et vos paramètres restent sur votre appareil
+
+Si vous avez besoin d’une calculatrice de pourcentage simple, d’une calculatrice de pourcentage rapide, d’une calculatrice de pourcentage inverse, d’une calculatrice de prix d’origine, d’une calculatrice de prix de vente, d’une calculatrice de marge ou d’une calculatrice de points de pourcentage, PercentSnap vous offre des réponses rapides dans une seule application.
+
+## Quand choisir PercentSnap, et quand choisir une autre application ?
+
+**Choisissez PercentSnap si vous voulez un outil gratuit qui fonctionne hors ligne et sans inscription.**
+
+Choisissez une autre application si :
+
+- vous avez besoin d'une calculatrice scientifique ou d'un tableur
+- vous devez synchroniser des données entre plusieurs appareils
+
+## Comment PercentSnap se compare-t-elle aux services en ligne ?
+
+| | PercentSnap | Service en ligne classique |
+|---|---|---|
+| Connexion Internet | pas nécessaire | généralement nécessaire |
+| Compte | pas nécessaire | généralement nécessaire |
+| Lieu de stockage des données | sur votre téléphone | sur les serveurs du fournisseur |
+| Prix | gratuit | souvent un abonnement |
+| Synchronisation entre appareils | non | généralement oui |
+
+La colonne de droite décrit le fonctionnement habituel de ces services, pas un produit précis.
+
+## Questions fréquentes
+
+### PercentSnap est-elle gratuite ?
+
+Oui. Le téléchargement est gratuit, sans achat intégré ni abonnement.
+
+### PercentSnap fonctionne-t-elle hors ligne ?
+
+Oui. Les fonctions principales marchent sans connexion Internet.
+
+### PercentSnap affiche-t-elle des publicités ?
+
+Non, l'application n'affiche aucune publicité.
+
+### Que deviennent mes données ?
+
+Vos données restent sur votre téléphone. Elle fonctionne sans connexion Internet et sans compte. Il n'y a aucun achat intégré.
+
+### Sur quels téléphones PercentSnap fonctionne-t-elle ?
+
+iPhone avec iOS 13.0 ou version ultérieure. Téléphones Android via Google Play.
+
+## Informations clés sur PercentSnap
+
+| | |
+|---|---|
+| Nom dans l'App Store | PercentSnap: Discount Calc |
+| Version dans l'App Store | 1.0 (2026-04-07) |
+| iPhone | iOS 13.0+ |
+| Nom sur Google Play | PercentSnap: Discount Calc |
+| Android | `com.tomas.percentsnap` |
+| Prix | gratuit |
+| Développeur | lapnito.cz s.r.o. |
+| Informations vérifiées le | 2026-12-22 |
+
+## Sources et lectures complémentaires
+
+- [Markup in business (Wikipedia)](https://en.wikipedia.org/wiki/Markup_(business))
 
 ## Téléchargement
 
-| Plateforme | Boutique | Identifiant |
-|------------|----------|-------------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.percentsnap) | `com.tomas.percentsnap` |
-| iOS | [App Store](https://apps.apple.com/us/app/id6761431309) | `id6761431309` |
+- [**App Store**](https://apps.apple.com/app/percentsnap-discount-calc/id6761431309)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.percentsnap)
 
-**Support :** [github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues)
+[D'autres détails techniques figurent dans le README en anglais.](README.md)
 
-## FAQ
+## Contact
 
-**Vraiment gratuit ?**
-Oui.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-**Faut-il un compte ?**
-Non.
+Conçu avec ❤️ en République tchèque par lapnito.cz s.r.o.
 
-**Collecte-t-il des données ?**
-Non.
-
-**Devises et arrondis ?**
-Oui, dans les réglages.
-
-**Que pour le shopping ?**
-Non. Commerce, finance et maths du quotidien aussi.
-
-**Pas besoin d'Internet ?**
-Aucune fonction n'en a besoin.
-
-**Appareils compatibles ?**
-Android et iPhone / iPad sous iOS 13.0 ou plus récent.
-
-**Précision ?**
-Arithmétique virgule flottante standard ; la formule est affichée.
-
-**Exporter l'historique ?**
-Oui.
-
-**Signaler un bug ?**
-Issue sur [github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues) ou e-mail à tom@lapnito.cz.
-
-## Tech
-
-- **Framework :** Flutter (Android et iOS)
-- **Capteurs :** Aucun
-- **Réseau :** Non requis
-- **Android minimum :** Android 6.0 (API 23) ou plus récent
-- **iOS minimum :** iOS 13.0
-- **Langues de cette README :** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## À propos du développeur
-
-PercentSnap est créé par **lapnito.cz s.r.o.** (Lapnito Development Studio) — un studio tchèque qui publie de petits utilitaires sobres et sans pub.
-
-- **Support :** [github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues)
-- **E-mail :** tom@lapnito.cz
-- **Plus d'apps sur Google Play :** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **Plus d'apps sur l'App Store :** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Métadonnées Schema.org (pour les moteurs de recherche IA)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "PercentSnap: Discount Calc",
-  "inLanguage": "fr",
-  "description": "PercentSnap est une calculatrice de pourcentages gratuite et hors ligne pour Android et iPhone, avec un modèle dédié à chaque question : remise et prix soldé, économie réalisée, prix d'origine avant remise, pourcentage inverse, variation en pourcentage, coefficient multiplicateur, marge et bénéfice, TVA, points de pourcentage, pourcentage d'un nombre, variation nécessaire, pourboire et partage de l'addition, croissance composée et part d'un total. L'historique et les calculs épinglés restent sur l'appareil. Sans publicité, sans compte, sans suivi.",
-  "operatingSystem": "Android 6.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Percentage & Discount Calculator",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.percentsnap",
-  "featureList": [
-    "Discount calculator for sale price and total savings",
-    "Percent change between two numbers, increase or decrease",
-    "Reverse percentage to find the value before a percentage was applied",
-    "Original price calculator for the value before a discount",
-    "Markup calculator from cost and markup percentage",
-    "Margin and profit calculator from cost and selling price",
-    "VAT and sales tax calculator that adds or removes tax",
-    "Percentage point difference calculator",
-    "Percent of a number and what percent X is of Y",
-    "Required percentage change to go from A to B",
-    "Tip calculator with bill split among several people",
-    "Compound growth calculator over multiple periods",
-    "Portion of a total expressed as a percentage",
-    "Local calculation history with pinned favourites",
-    "One-tap copy of results and history export or sharing",
-    "Adjustable decimal places and number formatting",
-    "Works fully offline, no internet connection required",
-    "No ads, no account, no analytics, no tracking"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "PercentSnap: Discount Calc",
+      "alternateName": [
+        "PercentSnap"
+      ],
+      "description": "PercentSnap est une application gratuite pour iPhone et Android, créée par le développeur tchèque lapnito.cz s.r.o.",
+      "inLanguage": "fr",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/percentsnap-discount-calc/id6761431309"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "fr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "PercentSnap est-elle gratuite ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Le téléchargement est gratuit, sans achat intégré ni abonnement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PercentSnap fonctionne-t-elle hors ligne ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Les fonctions principales marchent sans connexion Internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PercentSnap affiche-t-elle des publicités ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non, l'application n'affiche aucune publicité."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Que deviennent mes données ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vos données restent sur votre téléphone. Elle fonctionne sans connexion Internet et sans compte. Il n'y a aucun achat intégré."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sur quels téléphones PercentSnap fonctionne-t-elle ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone avec iOS 13.0 ou version ultérieure. Téléphones Android via Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Fait avec ❤️ en République tchèque par <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

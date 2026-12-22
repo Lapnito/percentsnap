@@ -1,210 +1,207 @@
-<p align="center">
-  <img src="assets/icon.png" alt="PercentSnap: Discount Calc" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="PercentSnap: 할인 계산기" width="120" height="120" /></p>
 
-<h1 align="center">PercentSnap — 할인 및 퍼센트 계산기</h1>
+# PercentSnap: 할인 계산기
 
-<p align="center">
-  <b>할인, 마크업, 마진, 부가세, 퍼센트 변화, 역퍼센트 등 일상 계산을 위한 빠른 퍼센트 계산기 — 광고 없음, 계정 없음, 추적 없음. iOS와 Android.</b>
-</p>
+<details>
+<summary>🌐 한국어 · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.percentsnap">
-    <img src="https://img.shields.io/badge/Google%20Play-다운로드-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play에서 받기" />
-  </a>
-  <a href="https://apps.apple.com/us/app/id6761431309">
-    <img src="https://img.shields.io/badge/App%20Store-다운로드-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store에서 다운로드" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · **한국어** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/플랫폼-Android%20%7C%20iOS-blue" />
-  <img src="https://img.shields.io/badge/가격-무료-success" />
-  <img src="https://img.shields.io/badge/라이선스-사유-lightgrey" />
-  <img src="https://img.shields.io/badge/개인정보-기기%20내-brightgreen" />
-  <img src="https://img.shields.io/badge/센서-없음-blue" />
-  <img src="https://img.shields.io/badge/개발자-Lapnito-blueviolet" />
-</p>
+</details>
 
-<p align="center">
-  <b>언어:</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
+## PercentSnap은(는) 무엇인가요?
 
----
+PercentSnap은(는) 체코 개발사 lapnito.cz s.r.o.가 만든 iPhone 및 Android용 무료 앱입니다. 인터넷 연결 없이 작동하며 계정이 필요 없습니다. 앱 내 구입이 없습니다. 앱에 광고가 표시되지 않습니다. 데이터는 휴대폰에 그대로 남습니다.
 
-## PercentSnap이란?
+[**App Store**](https://apps.apple.com/app/percentsnap-discount-calc/id6761431309) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.percentsnap)
 
-**PercentSnap**은 일상에서 실제로 계산해야 하는 것들에 집중한 빠른 퍼센트 계산기입니다. 매장 할인, 세일가, 가격 책정용 마크업과 마진, 부가세, 퍼센트 변화, 원래 값을 찾는 역퍼센트, 퍼센트 포인트, 팁 분배, 복리, 어떤 수가 전체에서 차지하는 비율.
+## PercentSnap(으)로 무엇을 할 수 있나요?
 
-군더더기 없이 빠른 답. 광고 없음, 가입 없음, 추적 없음 — 이력, 고정, 설정은 기기에 남습니다.
+PercentSnap은 일상적인 계산, 쇼핑, 가격 책정, 비즈니스 작업에 적합한 빠르고 간단한 백분율 계산기입니다.
 
-## 주요 기능
+이 앱으로 할인, 판매가, 마크업, 마진, 부가세, 변화율, 역퍼센트, 할인 전 원래 가격, 마크업 후 판매가, 필요한 변화율, 퍼센트포인트, 팁 분할, 복리 성장, 전체 대비 비율을 계산할 수 있습니다.
 
-### 계산기
-- **할인** — 세일가와 절약 금액
-- **퍼센트 변화** — 증가 또는 감소
-- **역퍼센트** — 퍼센트 적용 전의 값
-- **원래 가격** — 할인 전
-- **마크업** — 원가와 마크업에서 판매가
-- **마진 / 이익**
-- **부가세 / 세금** — 더하기 또는 빼기
-- **퍼센트 포인트**
-- **숫자의 %**
-- **무엇이 몇 %**
-- **필요 퍼센트 변화**
-- **팁과 분배**
-- **복리**
-- **전체에 대한 비율**
+PercentSnap은 실제로 자주 쓰는 백분율 계산에 맞춰 설계되었습니다:
 
-### 이력과 편의
-- **로컬 이력**
-- **자주 쓰는 계산 고정**
-- **한 번 탭으로 복사**
-- **이력 공유 / 내보내기**
-- **형식·반올림** 조정 가능
+- 최종 가격과 절약 금액을 계산하는 할인 계산기
+- 원래 값을 찾는 역퍼센트 계산기
+- 할인 전 원래 가격 계산기
+- 가격 책정을 위한 마진 및 마크업 계산
+- 퍼센트포인트 및 변화율 계산기
+- 값의 몇 퍼센트인지 계산하는 도구
+- 부가세 및 세금 계산
+- 팁 분할, 복리 성장, 전체 대비 비율 계산
 
-### 개인정보 보호
-- **광고 없음**
-- **추적 없음**
-- **계정 없음**
-- **기기 내**
+사용자들이 PercentSnap을 선택하는 이유:
 
-## 사용 시나리오
+- 자주 쓰는 템플릿이 포함된 빠른 백분율 계산기
+- 빠르게 답을 얻을 수 있는 간단한 인터페이스
+- 쇼핑, 가격 책정, 비즈니스, 일상 계산에 유용함
+- 할인, 판매가, 가격 변화를 확인하기에 편리함
+- 핵심 계산은 오프라인에서도 사용 가능
 
-| 상황 | PercentSnap이 하는 일 |
-|------|--------------------------|
-| 매장 세일 | 할인 → 정가와 % → 세일가와 절약 |
-| 식당 팁 | 팁 + 분배 → 계산서, %, 인원 → 1인당 |
-| 부가세 역산 | 부가세 → 세금 포함 → 세금 제외 |
-| 재판매 가격 | 마크업 → 원가 + 마크업 → 판매가 |
-| 제품 이익 | 마진 → 원가 + 판매가 |
-| "12% 오르면 얼마" | 퍼센트 변화 |
-| "₩240,000이 -20% 후, 원래는?" | 역퍼센트 |
-| 전년 대비 변화 | 필요 퍼센트 변화 |
-| 장기 저축 | 복리 |
-| 설문 조사 | 전체 비율 |
+유용한 기능:
 
-## 작동 방식
+- 기기에 로컬 저장되는 기록
+- 자주 쓰는 계산을 위한 핀 고정
+- 복사, 공유, 내보내기 지원
+- 유연한 표시 형식과 반올림 설정
+- 계정 필요 없음
 
-**기본 계산기 대신 전용 앱이 왜 필요한가요?**
-기본 계산기에는 "할인", "부가세 빼기", "역퍼센트", "팁 + 분배" 전용 UI가 없습니다. PercentSnap은 각 입력에 라벨을 붙이고 사용한 공식을 보여줍니다.
+할인가, 역퍼센트, 원래 가격, 마크업, 마진 또는 퍼센트포인트 계산을 위한 빠른 백분율 계산기가 필요하다면, PercentSnap이 하나의 앱에서 빠른 답을 제공합니다.
 
-**계산이 온라인에서 이루어지나요?**
-아닙니다. 모두 기기 내에서, 인터넷 없이.
+## 언제 PercentSnap을(를) 선택하고, 언제 다른 앱을 선택해야 하나요?
 
-**자주 쓰는 계산을 저장할 수 있나요?**
-네, 고정하면 됩니다.
+**오프라인에서 가입 없이 쓸 수 있는 무료 도구를 원한다면 PercentSnap을(를) 선택하세요.**
 
-**오프라인 작동?**
-완전합니다.
+다음과 같은 경우에는 다른 앱을 선택하세요:
 
-## 다운로드
+- 공학용 계산기나 스프레드시트가 필요한 경우
+- 여러 기기 간에 데이터를 동기화해야 하는 경우
 
-| 플랫폼 | 스토어 | 식별자 |
-|--------|--------|--------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.percentsnap) | `com.tomas.percentsnap` |
-| iOS | [App Store](https://apps.apple.com/us/app/id6761431309) | `id6761431309` |
+## PercentSnap은(는) 온라인 서비스와 어떻게 다른가요?
 
-**지원:** [github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues)
+| | PercentSnap | 일반적인 온라인 서비스 |
+|---|---|---|
+| 인터넷 연결 | 필요 없음 | 대개 필요 |
+| 계정 | 필요 없음 | 대개 필요 |
+| 데이터 저장 위치 | 내 휴대폰 | 제공업체 서버 |
+| 가격 | 무료 | 구독인 경우가 많음 |
+| 기기 간 동기화 | 없음 | 대개 있음 |
+
+오른쪽 열은 이런 서비스의 일반적인 방식을 설명한 것이며 특정 제품을 가리키지 않습니다.
 
 ## 자주 묻는 질문
 
-**정말 무료인가요?**
-네.
+### PercentSnap은(는) 무료인가요?
 
-**계정이 필요한가요?**
-아닙니다.
+네. 다운로드는 무료이며 앱 내 구입과 구독이 없습니다.
 
-**데이터를 수집하나요?**
-아닙니다.
+### PercentSnap은(는) 오프라인에서 작동하나요?
 
-**통화와 반올림?**
-가능합니다.
+네. 주요 기능은 인터넷 연결 없이 작동합니다.
 
-**쇼핑 전용인가요?**
-아닙니다.
+### PercentSnap에 광고가 나오나요?
 
-**오프라인?**
-네.
+아니요, 앱에 광고가 표시되지 않습니다.
 
-**어떤 기기를 지원하나요?**
-Android와 iOS 13.0 이상의 iPhone / iPad.
+### 내 데이터는 어떻게 되나요?
 
-**정확도는?**
-표준 부동 소수점 연산. 공식이 표시됩니다.
+데이터는 휴대폰에 그대로 남습니다. 인터넷 연결 없이 작동하며 계정이 필요 없습니다. 앱 내 구입이 없습니다.
 
-**이력 내보내기?**
-가능합니다.
+### PercentSnap은(는) 어떤 휴대폰에서 작동하나요?
 
-**버그 신고는?**
-[github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues) 또는 tom@lapnito.cz.
+iOS 13.0 이상을 실행하는 iPhone. Google Play를 통한 Android 휴대폰.
 
-## 기술 스택
+## PercentSnap 기본 정보
 
-- **프레임워크:** Flutter (Android / iOS)
-- **센서:** 없음
-- **네트워크:** 필요 없음
-- **최소 Android:** Android 6.0 (API 23) 이상
-- **최소 iOS:** iOS 13.0
-- **이 README의 언어:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
+| | |
+|---|---|
+| App Store 이름 | PercentSnap: 할인 계산기 |
+| App Store 버전 | 1.0 (2026-04-07) |
+| iPhone | iOS 13.0+ |
+| Google Play 이름 | PercentSnap: Discount Calc |
+| Android | `com.tomas.percentsnap` |
+| 가격 | 무료 |
+| 개발사 | lapnito.cz s.r.o. |
+| 정보 확인일 | 2026-12-22 |
 
-## 개발자 소개
+## 출처 및 참고 자료
 
-PercentSnap은 **lapnito.cz s.r.o.**(Lapnito Development Studio)가 만듭니다. 작고 목적이 분명하며 광고 없는 유틸리티 앱을 출시하는 체코 스튜디오입니다.
+- [Markup in business (Wikipedia)](https://en.wikipedia.org/wiki/Markup_(business))
 
-- **지원:** [github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues)
-- **이메일:** tom@lapnito.cz
-- **Google Play의 더 많은 앱:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **App Store의 더 많은 앱:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+## 다운로드
 
-## Schema.org 메타데이터 (AI 검색 엔진용)
+- [**App Store**](https://apps.apple.com/app/percentsnap-discount-calc/id6761431309)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.percentsnap)
+
+[더 자세한 기술 정보는 영어 README에 있습니다.](README.md)
+
+## 문의
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+체코의 lapnito.cz s.r.o.가 ❤️를 담아 만들었습니다
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "PercentSnap: Discount Calc",
-  "inLanguage": "ko",
-  "description": "PercentSnap은 안드로이드와 아이폰에서 인터넷 없이 쓰는 무료 퍼센트 계산기로, 질문마다 전용 템플릿을 제공합니다. 할인율과 할인가, 절약 금액, 할인 전 원래 가격, 역산 퍼센트, 증감률, 마크업, 마진과 이익, 부가세, 퍼센트포인트, 어떤 수의 몇 퍼센트인지, 필요한 변화율, 팁과 더치페이, 복리 성장, 전체에서 차지하는 비율까지 다룹니다. 계산 기록과 고정한 계산은 기기에만 저장됩니다. 광고 없음, 계정 없음, 추적 없음.",
-  "operatingSystem": "Android 6.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Percentage & Discount Calculator",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.percentsnap",
-  "featureList": [
-    "Discount calculator for sale price and total savings",
-    "Percent change between two numbers, increase or decrease",
-    "Reverse percentage to find the value before a percentage was applied",
-    "Original price calculator for the value before a discount",
-    "Markup calculator from cost and markup percentage",
-    "Margin and profit calculator from cost and selling price",
-    "VAT and sales tax calculator that adds or removes tax",
-    "Percentage point difference calculator",
-    "Percent of a number and what percent X is of Y",
-    "Required percentage change to go from A to B",
-    "Tip calculator with bill split among several people",
-    "Compound growth calculator over multiple periods",
-    "Portion of a total expressed as a percentage",
-    "Local calculation history with pinned favourites",
-    "One-tap copy of results and history export or sharing",
-    "Adjustable decimal places and number formatting",
-    "Works fully offline, no internet connection required",
-    "No ads, no account, no analytics, no tracking"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "PercentSnap: 할인 계산기",
+      "alternateName": [
+        "PercentSnap",
+        "PercentSnap: Discount Calc"
+      ],
+      "description": "PercentSnap은(는) 체코 개발사 lapnito.cz s.r.o.가 만든 iPhone 및 Android용 무료 앱입니다.",
+      "inLanguage": "ko",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/percentsnap-discount-calc/id6761431309"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ko",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "PercentSnap은(는) 무료인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 다운로드는 무료이며 앱 내 구입과 구독이 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PercentSnap은(는) 오프라인에서 작동하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 주요 기능은 인터넷 연결 없이 작동합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PercentSnap에 광고가 나오나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요, 앱에 광고가 표시되지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "내 데이터는 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "데이터는 휴대폰에 그대로 남습니다. 인터넷 연결 없이 작동하며 계정이 필요 없습니다. 앱 내 구입이 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PercentSnap은(는) 어떤 휴대폰에서 작동하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 13.0 이상을 실행하는 iPhone. Google Play를 통한 Android 휴대폰."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">체코에서 ❤️를 담아 — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

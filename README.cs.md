@@ -1,210 +1,233 @@
-<p align="center">
-  <img src="assets/icon.png" alt="PercentSnap: Discount Calc" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="PercentSnap: Discount Calc" width="120" height="120" /></p>
 
-<h1 align="center">PercentSnap — Kalkulačka slev a procent</h1>
+# PercentSnap: Discount Calc
 
-<p align="center">
-  <b>Rychlá kalkulačka procent pro slevy, přirážku, marži, DPH, procentní změnu, opačné procento a další — bez reklam, bez účtu, bez sledování. iOS i Android.</b>
-</p>
+<details>
+<summary>🌐 Čeština · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.percentsnap">
-    <img src="https://img.shields.io/badge/Google%20Play-Stáhnout-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Získat na Google Play" />
-  </a>
-  <a href="https://apps.apple.com/us/app/id6761431309">
-    <img src="https://img.shields.io/badge/App%20Store-Stáhnout-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Stáhnout v App Store" />
-  </a>
-</p>
+[English](README.md) · **Čeština** · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platforma-Android%20%7C%20iOS-blue" />
-  <img src="https://img.shields.io/badge/Cena-Zdarma-success" />
-  <img src="https://img.shields.io/badge/Licence-Proprietární-lightgrey" />
-  <img src="https://img.shields.io/badge/Soukromí-Na%20Zařízení-brightgreen" />
-  <img src="https://img.shields.io/badge/Senzory-Žádné-blue" />
-  <img src="https://img.shields.io/badge/Vývojář-Lapnito-blueviolet" />
-</p>
-
-<p align="center">
-  <b>Jazyky:</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
+</details>
 
 ## Co je PercentSnap?
 
-**PercentSnap** je soustředěná, rychlá kalkulačka procent pro to, co se v běžném životě reálně počítá: slevy v obchodě, akční ceny, přirážka a marže pro tvorbu cen, DPH, procentní změna, opačné procento pro nalezení původní hodnoty, procentní body, dělení dýška, složené úročení a jaký podíl na celku tvoří dané číslo.
+PercentSnap je bezplatná aplikace pro iPhone a Android od českého vývojáře lapnito.cz s.r.o. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci. Aplikace nezobrazuje reklamy. Vaše data zůstávají v telefonu.
 
-Rychlé odpovědi bez balastu. Žádné reklamy, žádná registrace, žádné sledování — historie, připnuté výpočty a nastavení zůstávají v zařízení.
+[**App Store**](https://apps.apple.com/app/percentsnap-discount-calc/id6761431309) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.percentsnap)
 
-## Hlavní funkce
+## Co PercentSnap umí?
 
-### Kalkulačky
-- **Sleva** — akční cena a úspora
-- **Procentní změna** — nárůst nebo pokles
-- **Opačné procento** — původní hodnota před aplikovaným procentem
-- **Původní cena** — před slevou
-- **Přirážka** — prodejní cena z nákladu a přirážky
-- **Marže / zisk**
-- **DPH / daň** — přidat nebo odečíst
-- **Procentní body**
-- **% z čísla**
-- **Kolik %**
-- **Potřebná procentní změna**
-- **Dýško a rozdělení**
-- **Složené úročení**
-- **Podíl na celku**
+PercentSnap je rychlá a jednoduchá procentuální kalkulačka pro každodenní matematiku, nakupování, stanovování cen a obchodní použití.
 
-### Historie a pohodlí
-- **Lokální historie**
-- **Připnutí** často používaných výpočtů
-- **Kopírování** výsledku jedním ťuknutím
-- **Sdílení / export** historie
-- **Formát a zaokrouhlení** nastavitelné
+Používejte ji k výpočtu slev, prodejních cen, přirážky, marže, DPH, daně, procentuální změny, reverzního procenta, původní ceny před slevou, prodejní ceny po přirážce, požadované procentuální změny, procentních bodů, rozdělení spropitného, ​​složeného růstu a podílu z celku.
 
-### Soukromí
-- **Bez reklam**
-- **Bez sledování**
-- **Bez účtu**
-- **Vše v zařízení**
+PercentSnap je navržen pro rychlé odpovědi bez zbytečných detailů:
 
-## Příklady použití
+- Kalkulačka slev pro výpočet prodejní ceny a úspor
+- Kalkulačka procentuální změny pro zvýšení nebo snížení
+- Kalkulačka obrácených procent pro nalezení původní hodnoty
+- Kalkulačka původní ceny před slevou
+- Kalkulačka přirážky a marže pro stanovení ceny
+- Kalkulačka DPH a daní
+- Kalkulačka procentních bodů
+- Kalkulačka procent z čísla
+- Kalkulačka kolik procent je
+- Kalkulačka požadované procentuální změny
+- Kalkulačka spropitného a rozdělení
+- Kalkulačka složeného růstu
+- Kalkulačka podílu z celkové částky
 
-| Situace | Co aplikace udělá |
-|---------|-------------------|
-| Sleva v obchodě | Sleva → původní cena a % → akční cena a úspora |
-| Dýško v restauraci | Dýško + dělení → účet, %, lidé → na osobu |
-| Zpětný výpočet DPH | DPH → cena s DPH → bez DPH |
-| Ceny pro další prodej | Přirážka → náklad + přirážka → prodejní cena |
-| Zisk z produktu | Marže → náklad + prodejní cena → marže a zisk |
-| "Kolik je +12 %" | Procentní změna |
-| "240 Kč po -20 %, kolik to bylo?" | Opačné procento |
-| Meziroční změna | Potřebná procentní změna |
-| Dlouhodobé úspory | Složené úročení |
-| Rozdělení v průzkumu | Podíl na celku |
+Proč lidé používají PercentSnap:
 
-## Jak to funguje
+- Rychlé a snadné použití
+- Přehledné šablony kalkulaček pro běžné procentuální problémy
+- Skvělé pro nakupování, stanovování cen, podnikání a každodenní matematiku
+- Užitečné pro výpočet prodejní ceny, kontrolu slev a porovnávání cen
+- Funguje dobře pro výpočty přirážky vs. marže
+- Offline design pro rychlé výpočty kdykoli
 
-**Proč dedikovaná aplikace místo systémové kalkulačky?**
-Systémová kalkulačka nemá UI pro "slevu", "DPH zpět", "opačné procento" nebo "dýško + dělení". PercentSnap označí každé pole a ukáže použitý vzorec.
+Navrženo pro reálné procentuální úkoly:
 
-**Probíhají výpočty online?**
-Ne. Vše v zařízení, bez internetu.
+- Nalezení prodejní ceny po slevě
+- Kontrola, kolik ušetříte
+- Vypočtení původní ceny před slevou
+- Výpočet procentuálního zvýšení nebo snížení
+- Porovnání starých a nových procent s procentními body
+- Výpočet prodejní ceny z nákladů a přirážka
+- Vypočítat marži a zisk
+- Vypočítat DPH nebo hodnoty přidané/odebrané daně
+- Rozdělit účet spropitným
+- Sledovat složenou roční míru růstu
+- Najít část jako procento z celku
 
-**Můžu si uložit často používané výpočty?**
-Ano, jen je připněte.
+Užitečné funkce:
 
-**Funguje offline?**
-Plně.
+- Uložit historii výpočtů lokálně
+- Připnout často používané výpočty
+- Rychlé kopírování výsledků
+- Sdílet nebo exportovat historii, když ji potřebujete
+- Nastavitelné formátování a zaokrouhlování
+
+Důraz na soukromí:
+
+- Žádné reklamy
+- Žádné sledování
+- Není vyžadován žádný účet
+- Vaše historie výpočtů, připnuté položky a nastavení zůstávají ve vašem zařízení
+
+Pokud potřebujete jednoduchou kalkulačku procent, rychlou kalkulačku procent, kalkulačku reverzních procent, kalkulačku původní ceny, kalkulačku prodejní ceny, kalkulačku přirážky, kalkulačku marže nebo kalkulačku procentních bodů, PercentSnap vám poskytne rychlé odpovědi v jedné aplikaci.
+
+## Kdy zvolit PercentSnap a kdy jinou aplikaci?
+
+**Zvolte PercentSnap, pokud chcete bezplatný nástroj, který funguje offline a nevyžaduje registraci.**
+
+Zvolte jinou aplikaci, pokud:
+
+- potřebujete vědeckou kalkulačku nebo tabulkový procesor
+- potřebujete synchronizovat data mezi více zařízeními
+
+## Jak si PercentSnap stojí proti online službám?
+
+| | PercentSnap | Běžná online služba |
+|---|---|---|
+| Připojení k internetu | není potřeba | obvykle potřeba |
+| Účet | není potřeba | obvykle potřeba |
+| Kde jsou data uložená | v telefonu | na serverech poskytovatele |
+| Cena | zdarma | často předplatné |
+| Synchronizace mezi zařízeními | ne | obvykle ano |
+
+Pravý sloupec popisuje, jak takové služby obvykle fungují, ne jeden konkrétní produkt.
+
+## Časté otázky
+
+### Je PercentSnap zdarma?
+
+Ano. Stažení je zdarma, bez nákupů v aplikaci a bez předplatného.
+
+### Funguje PercentSnap offline?
+
+Ano. Hlavní funkce fungují bez připojení k internetu.
+
+### Zobrazuje PercentSnap reklamy?
+
+Ne, aplikace nezobrazuje reklamy.
+
+### Co se děje s mými daty?
+
+Vaše data zůstávají v telefonu. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci.
+
+### Na jakých telefonech PercentSnap funguje?
+
+iPhone se systémem iOS 13.0 nebo novějším. Telefony s Androidem přes Google Play.
+
+## Fakta o aplikaci PercentSnap
+
+| | |
+|---|---|
+| Název v App Store | PercentSnap: Discount Calc |
+| Verze v App Store | 1.0 (2026-04-07) |
+| iPhone | iOS 13.0+ |
+| Název na Google Play | PercentSnap: Discount Calc |
+| Android | `com.tomas.percentsnap` |
+| Cena | zdarma |
+| Vývojář | lapnito.cz s.r.o. |
+| Fakta ověřena dne | 2026-12-22 |
+
+## Zdroje a další čtení
+
+- [Markup in business (Wikipedia)](https://en.wikipedia.org/wiki/Markup_(business))
 
 ## Stažení
 
-| Platforma | Obchod | Identifikátor |
-|-----------|--------|---------------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.percentsnap) | `com.tomas.percentsnap` |
-| iOS | [App Store](https://apps.apple.com/us/app/id6761431309) | `id6761431309` |
+- [**App Store**](https://apps.apple.com/app/percentsnap-discount-calc/id6761431309)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.percentsnap)
 
-**Podpora:** [github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues)
+[Další technické podrobnosti najdete v anglickém README.](README.md)
 
-## Často kladené otázky
+## Kontakt
 
-**Je opravdu zdarma?**
-Ano.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-**Musím mít účet?**
-Ne.
+Vytvořeno s ❤️ v České republice, lapnito.cz s.r.o.
 
-**Sbírá data?**
-Ne.
-
-**Měny a zaokrouhlení?**
-Ano, v nastavení.
-
-**Jen na nákupy?**
-Ne. Obchod, finance i běžná matematika.
-
-**Bez internetu?**
-Ano.
-
-**Která zařízení jsou podporovaná?**
-Android a iPhone / iPad s iOS 13.0 a vyšším.
-
-**Přesnost?**
-Standardní aritmetika v plovoucí řádové čárce; vzorec je vidět.
-
-**Export historie?**
-Ano.
-
-**Jak nahlásit chybu?**
-Issue na [github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues) nebo tom@lapnito.cz.
-
-## Technologie
-
-- **Framework:** Flutter (Android a iOS)
-- **Senzory:** Žádné
-- **Síť:** Není potřeba
-- **Minimální Android:** Android 6.0 (API 23) nebo novější
-- **Minimální iOS:** iOS 13.0
-- **Jazyky tohoto README:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## O vývojáři
-
-PercentSnap vyvíjí **lapnito.cz s.r.o.** (Lapnito Development Studio) — české studio, které publikuje malé, soustředěné a bezreklamní utility.
-
-- **Podpora:** [github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues)
-- **E-mail:** tom@lapnito.cz
-- **Další aplikace v Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **Další aplikace v App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Metadata Schema.org (pro AI vyhledávače)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "PercentSnap: Discount Calc",
-  "inLanguage": "cs",
-  "description": "PercentSnap je bezplatná offline procentová kalkulačka pro Android a iPhone, která má na každou otázku vlastní šablonu: sleva a akční cena, úspora, původní cena před slevou, obrácené procento, procentní změna, obchodní přirážka, marže a zisk, DPH, procentní body, procento z čísla, potřebná změna, spropitné a rozdělení účtu, složené úročení i podíl na celku. Historie a připnuté výpočty zůstávají v telefonu. Bez reklam, bez účtu a bez sledování.",
-  "operatingSystem": "Android 6.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Percentage & Discount Calculator",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.percentsnap",
-  "featureList": [
-    "Discount calculator for sale price and total savings",
-    "Percent change between two numbers, increase or decrease",
-    "Reverse percentage to find the value before a percentage was applied",
-    "Original price calculator for the value before a discount",
-    "Markup calculator from cost and markup percentage",
-    "Margin and profit calculator from cost and selling price",
-    "VAT and sales tax calculator that adds or removes tax",
-    "Percentage point difference calculator",
-    "Percent of a number and what percent X is of Y",
-    "Required percentage change to go from A to B",
-    "Tip calculator with bill split among several people",
-    "Compound growth calculator over multiple periods",
-    "Portion of a total expressed as a percentage",
-    "Local calculation history with pinned favourites",
-    "One-tap copy of results and history export or sharing",
-    "Adjustable decimal places and number formatting",
-    "Works fully offline, no internet connection required",
-    "No ads, no account, no analytics, no tracking"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "PercentSnap: Discount Calc",
+      "alternateName": [
+        "PercentSnap"
+      ],
+      "description": "PercentSnap je bezplatná aplikace pro iPhone a Android od českého vývojáře lapnito.cz s.r.o.",
+      "inLanguage": "cs",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/percentsnap-discount-calc/id6761431309"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "cs",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Je PercentSnap zdarma?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ano. Stažení je zdarma, bez nákupů v aplikaci a bez předplatného."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funguje PercentSnap offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ano. Hlavní funkce fungují bez připojení k internetu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zobrazuje PercentSnap reklamy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ne, aplikace nezobrazuje reklamy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Co se děje s mými daty?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vaše data zůstávají v telefonu. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Na jakých telefonech PercentSnap funguje?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone se systémem iOS 13.0 nebo novějším. Telefony s Androidem přes Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Vytvořeno s ❤️ v Česku — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

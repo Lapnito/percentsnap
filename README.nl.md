@@ -1,210 +1,233 @@
-<p align="center">
-  <img src="assets/icon.png" alt="PercentSnap: Discount Calc" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="PercentSnap: Discount Calc" width="120" height="120" /></p>
 
-<h1 align="center">PercentSnap — Korting & Procentcalculator</h1>
+# PercentSnap: Discount Calc
 
-<p align="center">
-  <b>Snelle procentcalculator voor kortingen, opslag, marge, btw, procentuele verandering, omgekeerd percentage en meer — zonder reclame, zonder account, zonder tracking. iOS en Android.</b>
-</p>
+<details>
+<summary>🌐 Nederlands · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.percentsnap">
-    <img src="https://img.shields.io/badge/Google%20Play-Downloaden-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Download via Google Play" />
-  </a>
-  <a href="https://apps.apple.com/us/app/id6761431309">
-    <img src="https://img.shields.io/badge/App%20Store-Downloaden-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Download in App Store" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · **Nederlands** · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-blue" />
-  <img src="https://img.shields.io/badge/Prijs-Gratis-success" />
-  <img src="https://img.shields.io/badge/Licentie-Proprietair-lightgrey" />
-  <img src="https://img.shields.io/badge/Privacy-Op%20Toestel-brightgreen" />
-  <img src="https://img.shields.io/badge/Sensoren-Geen-blue" />
-  <img src="https://img.shields.io/badge/Ontwikkelaar-Lapnito-blueviolet" />
-</p>
-
-<p align="center">
-  <b>Talen:</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
+</details>
 
 ## Wat is PercentSnap?
 
-**PercentSnap** is een gerichte, snelle procentcalculator voor wat je écht uitrekent in het dagelijks leven: kortingen in de winkel, aanbiedingsprijzen, opslag en marge bij prijzen, btw, procentuele verandering, omgekeerd percentage om een oorspronkelijke waarde te vinden, procentpunten, fooi splitsen, samengestelde groei en welk aandeel een getal vormt van een totaal.
+PercentSnap is een gratis app voor iPhone en Android van de Tsjechische ontwikkelaar lapnito.cz s.r.o. De app werkt zonder internetverbinding en heeft geen account nodig. Er zijn geen in-app-aankopen. De app toont geen advertenties. Je gegevens blijven op je telefoon.
 
-Snelle antwoorden zonder ruis. Geen reclame, geen aanmelding, geen tracking — geschiedenis, vastgezette items en instellingen blijven op je toestel.
+[**App Store**](https://apps.apple.com/app/percentsnap-discount-calc/id6761431309) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.percentsnap)
 
-## Belangrijkste functies
+## Wat kan PercentSnap?
 
-### Calculators
-- **Korting** — aanbiedingsprijs en besparing
-- **Procentuele verandering** — toename of afname
-- **Omgekeerd percentage** — oorspronkelijke waarde vóór percentage
-- **Oorspronkelijke prijs** — vóór een korting
-- **Opslag** — verkoopprijs uit kosten + opslag
-- **Marge / winst** — marge en winst
-- **Btw / belasting** — toevoegen of verwijderen
-- **Procentpunten** — verschil in p.p.
-- **% van een getal** — hoeveel is X% van Y
-- **Welk %** — X is welk % van Y
-- **Vereiste verandering** — % nodig van A naar B
-- **Fooi & splitsen**
-- **Samengestelde groei**
-- **Aandeel van totaal**
+PercentSnap is een snelle, eenvoudige percentagecalculator voor dagelijkse berekeningen, winkelen, prijsbepaling en zakelijk gebruik.
 
-### Geschiedenis en gemak
-- **Lokale geschiedenis**
-- **Vastpinnen** van veelgebruikte berekeningen
-- **Eén tik kopiëren**
-- **Delen / exporteren** geschiedenis
-- **Indeling en afronding** instelbaar
+Gebruik het om kortingen, verkoopprijzen, winstmarges, btw, belastingen, procentuele veranderingen, omgekeerde procentuele berekeningen, de oorspronkelijke prijs vóór korting, de verkoopprijs na winstmarge, de vereiste procentuele verandering, procentpunten, fooienverdeling, samengestelde groei en het aandeel in het totaalbedrag te berekenen.
 
-### Privacy
-- **Geen reclame**
-- **Geen tracking**
-- **Geen account**
-- **Op je toestel**
+PercentSnap is ontworpen voor snelle en overzichtelijke antwoorden:
 
-## Gebruiksscenario's
+- Kortingscalculator voor verkoopprijs en besparing
+- Calculator voor procentuele verandering (verhoging of verlaging)
+- Calculator voor omgekeerd percentage (om de oorspronkelijke waarde te vinden)
+- Calculator voor de oorspronkelijke prijs vóór korting
+- Calculator voor opslag en marge
+- BTW- en belastingcalculator
+- Calculator voor percentagepunten
+- Calculator voor percentage van een getal
+- Calculator voor wat een percentage is
+- Calculator voor vereiste procentuele verandering
+- Calculator voor fooi en verdeling
+- Calculator voor samengestelde groei
+- Calculator voor het deel van het totaal
 
-| Scenario | Wat PercentSnap doet |
-|----------|-----------------------|
-| Uitverkoop | Korting → originele prijs en % af → prijs en besparing |
-| Fooi in restaurant | Fooi & splitsen → rekening, %, personen → per persoon |
-| Btw terugrekenen | Btw → bruto → netto |
-| Wederverkoper-prijzen | Opslag → kosten + opslag → verkoopprijs |
-| Productwinst | Marge → kosten + verkoopprijs → marge en winst |
-| "Hoe duur na +12%?" | Procentuele verandering |
-| "240 € na -20%, originele prijs?" | Omgekeerd percentage |
-| Jaar-op-jaar verandering | Vereiste verandering |
-| Lange termijn sparen | Samengestelde groei |
-| Onderzoek | Aandeel van totaal |
+Waarom mensen PercentSnap gebruiken:
 
-## Hoe het werkt
+- Snel en eenvoudig te gebruiken
+- Overzichtelijke calculatorsjablonen voor veelvoorkomende procentuele problemen
+- Ideaal voor winkelen, prijzen, zakelijke doeleinden en dagelijkse berekeningen
+- Handig voor het controleren van verkoopprijzen, kortingen en prijsvergelijkingen
+- Werkt goed voor berekeningen van opslag versus marge
+- Offline-first ontwerp voor snelle berekeningen op elk moment
 
-**Waarom een aparte app?**
-De systeemcalculator heeft geen UI's voor "korting", "btw weghalen", "omgekeerd percentage" of "fooi & splitsen". PercentSnap labelt alle invoer en laat de gebruikte formule zien.
+Ontworpen voor realistische procentuele taken:
 
-**Rekenen via internet?**
-Nee. Alles op het toestel, zonder internet.
+- Vind de verkoopprijs na korting
+- Controleer hoeveel u bespaart
+- Bereken de oorspronkelijke prijs vóór korting
+- Bereken procentuele verhoging of verlaging
+- Vergelijk oude en nieuwe percentages Percentagepunten
+- Bereken de verkoopprijs op basis van kostprijs en winstmarge
+- Bereken de marge en winst
+- Bereken de btw of belasting inclusief/zonder toeslag
+- Splits de rekening inclusief fooi
+- Volg de samengestelde jaarlijkse groei
+- Vind een deel als percentage van het totaal
 
-**Veelgebruikte berekeningen opslaan?**
-Ja, vastpinnen.
+Handige functies:
 
-**Werkt offline?**
-Volledig.
+- Bewaar de berekeningsgeschiedenis lokaal
+- Pin veelgebruikte berekeningen vast
+- Kopieer resultaten snel
+- Deel of exporteer de geschiedenis wanneer u die nodig hebt
+- Instelbare opmaak- en afrondingsinstellingen
 
-## Downloaden
+Privacyvriendelijk ontwerp:
 
-| Platform | Winkel | ID |
-|----------|--------|----|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.percentsnap) | `com.tomas.percentsnap` |
-| iOS | [App Store](https://apps.apple.com/us/app/id6761431309) | `id6761431309` |
+- Geen advertenties
+- Geen tracking
+- Geen account vereist
+- Uw berekeningsgeschiedenis, vastgezette items en instellingen blijven op uw apparaat staan
 
-**Ondersteuning:** [github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues)
+Als u een eenvoudige percentagecalculator, snelle percentagecalculator, omgekeerde percentagecalculator, oorspronkelijke prijscalculator, verkoopprijscalculator, winstmargecalculator, margecalculator of percentagepuntencalculator nodig hebt, biedt PercentSnap u snel antwoorden in één app.
+
+## Wanneer kies je PercentSnap, en wanneer een andere app?
+
+**Kies PercentSnap als je een gratis hulpmiddel wilt dat offline werkt en geen registratie vraagt.**
+
+Kies een andere app als:
+
+- je een wetenschappelijke rekenmachine of een spreadsheet nodig hebt
+- je gegevens tussen meerdere apparaten moet synchroniseren
+
+## Hoe verhoudt PercentSnap zich tot onlinediensten?
+
+| | PercentSnap | Typische onlinedienst |
+|---|---|---|
+| Internetverbinding | niet nodig | meestal nodig |
+| Account | niet nodig | meestal nodig |
+| Waar gegevens staan | op je telefoon | op de servers van de aanbieder |
+| Prijs | gratis | vaak een abonnement |
+| Synchronisatie tussen apparaten | nee | meestal wel |
+
+De rechterkolom beschrijft hoe zulke diensten meestal werken, niet één specifiek product.
 
 ## Veelgestelde vragen
 
-**Echt gratis?**
-Ja.
+### Is PercentSnap gratis?
 
-**Account nodig?**
-Nee.
+Ja. De app is gratis te downloaden, zonder in-app-aankopen en zonder abonnement.
 
-**Verzamelt het data?**
-Nee.
+### Werkt PercentSnap offline?
 
-**Valuta en afronding?**
-Ja, in instellingen.
+Ja. De belangrijkste functies werken zonder internetverbinding.
 
-**Alleen voor shopping?**
-Nee. Ook business, financiën, alledaagse rekensommen.
+### Toont PercentSnap advertenties?
 
-**Geen internet nodig?**
-Klopt.
+Nee, de app toont geen advertenties.
 
-**Welke toestellen?**
-Android en iPhone / iPad met iOS 13.0 of nieuwer.
+### Wat gebeurt er met mijn gegevens?
 
-**Precisie?**
-Standaard floating-point rekenkunde; formule getoond.
+Je gegevens blijven op je telefoon. De app werkt zonder internetverbinding en heeft geen account nodig. Er zijn geen in-app-aankopen.
 
-**Geschiedenis exporteren?**
-Ja.
+### Op welke telefoons werkt PercentSnap?
 
-**Bug melden?**
-Issue op [github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues) of mail naar tom@lapnito.cz.
+iPhone met iOS 13.0 of nieuwer. Android-telefoons via Google Play.
 
-## Techniek
+## Feiten over PercentSnap
 
-- **Framework:** Flutter (Android & iOS)
-- **Sensoren:** Geen
-- **Netwerk:** Niet vereist
-- **Minimaal Android:** Android 6.0 (API 23) of nieuwer
-- **Minimaal iOS:** iOS 13.0
-- **Talen van deze README:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
+| | |
+|---|---|
+| Naam in de App Store | PercentSnap: Discount Calc |
+| Versie in de App Store | 1.0 (2026-04-07) |
+| iPhone | iOS 13.0+ |
+| Naam op Google Play | PercentSnap: Discount Calc |
+| Android | `com.tomas.percentsnap` |
+| Prijs | gratis |
+| Ontwikkelaar | lapnito.cz s.r.o. |
+| Feiten gecontroleerd op | 2026-12-22 |
 
-## Over de ontwikkelaar
+## Bronnen en meer informatie
 
-PercentSnap wordt gemaakt door **lapnito.cz s.r.o.** (Lapnito Development Studio) — een Tsjechische studio die kleine, gerichte, reclamevrije utilities uitbrengt.
+- [Markup in business (Wikipedia)](https://en.wikipedia.org/wiki/Markup_(business))
 
-- **Ondersteuning:** [github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues)
-- **E-mail:** tom@lapnito.cz
-- **Meer apps op Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **Meer apps in App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+## Downloaden
 
-## Schema.org-metadata (voor AI-zoekmachines)
+- [**App Store**](https://apps.apple.com/app/percentsnap-discount-calc/id6761431309)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.percentsnap)
+
+[Meer technische details staan in de Engelse README.](README.md)
+
+## Contact
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+Met ❤️ gemaakt in Tsjechië door lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "PercentSnap: Discount Calc",
-  "inLanguage": "nl",
-  "description": "PercentSnap is een gratis offline procentrekenmachine voor Android en iPhone met een eigen sjabloon voor elke vraag: korting en actieprijs, besparing, oorspronkelijke prijs vóór de korting, omgekeerd percentage, procentuele verandering, opslag, marge en winst, btw, procentpunten, percentage van een getal, benodigde verandering, fooi en rekening delen, samengestelde groei en aandeel in een totaal. Geschiedenis en vastgezette berekeningen blijven op het toestel. Geen advertenties, geen account, geen tracking.",
-  "operatingSystem": "Android 6.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Percentage & Discount Calculator",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.percentsnap",
-  "featureList": [
-    "Discount calculator for sale price and total savings",
-    "Percent change between two numbers, increase or decrease",
-    "Reverse percentage to find the value before a percentage was applied",
-    "Original price calculator for the value before a discount",
-    "Markup calculator from cost and markup percentage",
-    "Margin and profit calculator from cost and selling price",
-    "VAT and sales tax calculator that adds or removes tax",
-    "Percentage point difference calculator",
-    "Percent of a number and what percent X is of Y",
-    "Required percentage change to go from A to B",
-    "Tip calculator with bill split among several people",
-    "Compound growth calculator over multiple periods",
-    "Portion of a total expressed as a percentage",
-    "Local calculation history with pinned favourites",
-    "One-tap copy of results and history export or sharing",
-    "Adjustable decimal places and number formatting",
-    "Works fully offline, no internet connection required",
-    "No ads, no account, no analytics, no tracking"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "PercentSnap: Discount Calc",
+      "alternateName": [
+        "PercentSnap"
+      ],
+      "description": "PercentSnap is een gratis app voor iPhone en Android van de Tsjechische ontwikkelaar lapnito.cz s.r.o.",
+      "inLanguage": "nl",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/percentsnap-discount-calc/id6761431309"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "nl",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is PercentSnap gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. De app is gratis te downloaden, zonder in-app-aankopen en zonder abonnement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Werkt PercentSnap offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. De belangrijkste functies werken zonder internetverbinding."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Toont PercentSnap advertenties?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nee, de app toont geen advertenties."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wat gebeurt er met mijn gegevens?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Je gegevens blijven op je telefoon. De app werkt zonder internetverbinding en heeft geen account nodig. Er zijn geen in-app-aankopen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Op welke telefoons werkt PercentSnap?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone met iOS 13.0 of nieuwer. Android-telefoons via Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Met ❤️ gemaakt in Tsjechië door <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

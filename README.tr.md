@@ -1,210 +1,207 @@
-<p align="center">
-  <img src="assets/icon.png" alt="PercentSnap: Discount Calc" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="PercentSnap: İndirim Hesabı" width="120" height="120" /></p>
 
-<h1 align="center">PercentSnap — İndirim ve Yüzde Hesaplayıcı</h1>
+# PercentSnap: İndirim Hesabı
 
-<p align="center">
-  <b>İndirimler, kâr marjı, ek ücret, KDV, yüzde değişimi, ters yüzde gibi günlük hesaplar için hızlı yüzde hesaplayıcı — reklamsız, hesapsız, takipsiz. iOS ve Android.</b>
-</p>
+<details>
+<summary>🌐 Türkçe · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.percentsnap">
-    <img src="https://img.shields.io/badge/Google%20Play-İndir-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play'de edinin" />
-  </a>
-  <a href="https://apps.apple.com/us/app/id6761431309">
-    <img src="https://img.shields.io/badge/App%20Store-İndir-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store'dan indirin" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · **Türkçe** · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-blue" />
-  <img src="https://img.shields.io/badge/Fiyat-Ücretsiz-success" />
-  <img src="https://img.shields.io/badge/Lisans-Tescilli-lightgrey" />
-  <img src="https://img.shields.io/badge/Gizlilik-Cihazda-brightgreen" />
-  <img src="https://img.shields.io/badge/Sensörler-Yok-blue" />
-  <img src="https://img.shields.io/badge/Geliştirici-Lapnito-blueviolet" />
-</p>
-
-<p align="center">
-  <b>Diller:</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
+</details>
 
 ## PercentSnap nedir?
 
-**PercentSnap** günlük yaşamda gerçekten hesaplamanız gereken şeyler için odaklı, hızlı bir yüzde hesaplayıcısıdır: mağazada indirim, indirimli fiyat, fiyatlama için ek ücret ve marj, KDV, yüzde değişimi, orijinal değeri bulmak için ters yüzde, yüzde puanı, bahşiş bölme, bileşik büyüme ve bir sayının toplamın hangi oranı olduğu.
+PercentSnap, Çek geliştirici lapnito.cz s.r.o. tarafından iPhone ve Android için yapılmış ücretsiz bir uygulamadır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur. Uygulama reklam göstermez. Verileriniz telefonunuzda kalır.
 
-Lüzumsuz şey yok, hızlı cevap. Reklam yok, kayıt yok, takip yok — geçmiş, sabitlenmiş hesaplar ve ayarlar cihazınızda kalır.
+[**App Store**](https://apps.apple.com/app/percentsnap-discount-calc/id6761431309) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.percentsnap)
 
-## Temel özellikler
+## PercentSnap neler yapabilir?
 
-### Hesaplayıcılar
-- **İndirim** — indirimli fiyat ve tasarruf
-- **Yüzde değişimi** — artış veya azalış
-- **Ters yüzde** — yüzdesi uygulanmadan önceki değer
-- **Orijinal fiyat** — indirimden önce
-- **Ek ücret (markup)** — maliyet + ek ücretten satış fiyatı
-- **Marj / kâr**
-- **KDV / vergi** — ekle veya çıkar
-- **Yüzde puanı**
-- **Bir sayının yüzdesi**
-- **Hangi yüzde**
-- **Gerekli yüzde değişimi**
-- **Bahşiş ve bölme**
-- **Bileşik büyüme**
-- **Toplamın oranı**
+PercentSnap; günlük matematik, alışveriş, fiyatlandırma ve iş kullanımı için tasarlanmış hızlı ve sade bir yüzde hesaplayıcıdır.
 
-### Geçmiş ve kolaylık
-- **Yerel geçmiş**
-- **Sık kullanılanları sabitle**
-- **Tek dokunuşla kopyala**
-- **Geçmişi paylaş / dışa aktar**
-- **Biçim ve yuvarlama** ayarlanabilir
+Bu uygulamayla indirim, indirimli fiyat, kâr payı, marj, KDV, yüzde değişim, ters yüzde, indirim öncesi orijinal fiyat, kâr payı sonrası satış fiyatı, gerekli yüzde değişim, yüzde puan, bahşiş bölüştürme, bileşik büyüme ve toplamın parçasını hesaplayabilirsiniz.
 
-### Gizlilik
-- **Reklamsız**
-- **Takipsiz**
-- **Hesapsız**
-- **Cihazda**
+PercentSnap, gerçek hayatta sık kullanılan yüzde hesapları için tasarlanmıştır:
 
-## Kullanım senaryoları
+- Son fiyatı ve tasarrufu hesaplayan indirim hesaplayıcı
+- Orijinal değeri bulan ters yüzde hesaplayıcı
+- İndirim öncesi orijinal fiyat hesaplayıcı
+- Fiyatlandırma için marj ve kâr payı hesapları
+- Yüzde puan ve yüzde değişim hesaplayıcı
+- Bir değerin yüzdesini ve bir parçanın toplamın yüzde kaçı olduğunu hesaplayan araçlar
+- KDV ve vergi hesapları
+- Bahşiş bölüştürme, bileşik büyüme ve toplamın parçası hesapları
 
-| Senaryo | PercentSnap ne yapar |
-|---------|----------------------|
-| Mağaza indirimi | İndirim → fiyat ve % → indirimli fiyat ve tasarruf |
-| Bahşiş | Bahşiş + bölme → hesap, %, kişi sayısı → kişi başı |
-| Ters KDV | KDV → KDV dahil → KDV hariç |
-| Yeniden satış fiyatı | Ek ücret → maliyet + ek ücret → satış fiyatı |
-| Kâr | Marj → maliyet + satış fiyatı |
-| "%12 zamla ne olur" | Yüzde değişimi |
-| "240 ₺ %20 indirimden sonra, orijinali?" | Ters yüzde |
-| Yıllık değişim | Gerekli yüzde değişimi |
-| Uzun vadeli birikim | Bileşik büyüme |
-| Anketler | Toplamın oranı |
+Kullanıcılar neden PercentSnap'i seçiyor:
 
-## Nasıl çalışır
+- Odaklı şablonlarla hızlı yüzde hesaplayıcı
+- Hızlı sonuç için sade arayüz
+- Alışveriş, fiyatlandırma, iş ve günlük matematik için kullanışlı
+- İndirimleri, kampanyalı fiyatları ve fiyat değişimlerini kontrol etmek için ideal
+- Temel hesaplamalarda çevrimdışı çalışır
 
-**Sistem hesaplayıcısı yerine niye ayrı uygulama?**
-Sistem hesaplayıcısının "indirim", "KDV çıkar", "ters yüzde" veya "bahşiş + bölme" için arayüzü yoktur. PercentSnap her alanı etiketler ve kullanılan formülü gösterir.
+Faydalı özellikler:
 
-**Hesaplamalar çevrimiçi mi?**
-Hayır. Hepsi cihazda, internetsiz.
+- Cihazda yerel olarak saklanan geçmiş
+- Sık kullanılan hesapları sabitleme
+- Kopyalama, paylaşma ve dışa aktarma seçenekleri
+- Esnek biçimlendirme ve yuvarlama ayarları
+- Hesap gerektirmez
 
-**Sık hesapları kaydedebilir miyim?**
-Evet, sabitleyerek.
+İndirimli fiyat, ters yüzde, orijinal fiyat, kâr payı, marj veya yüzde puan hesaplamak için hızlı bir yüzde hesaplayıcı arıyorsanız, PercentSnap tek uygulamada hızlı yanıt verir.
 
-**Çevrimdışı çalışır mı?**
-Tamamen.
+## Ne zaman PercentSnap, ne zaman başka bir uygulama seçilmeli?
 
-## İndir
+**Çevrimdışı ve kayıt olmadan çalışan ücretsiz bir araç istiyorsanız PercentSnap uygulamasını seçin.**
 
-| Platform | Mağaza | Tanımlayıcı |
-|----------|--------|-------------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.percentsnap) | `com.tomas.percentsnap` |
-| iOS | [App Store](https://apps.apple.com/us/app/id6761431309) | `id6761431309` |
+Şu durumlarda başka bir uygulama seçin:
 
-**Destek:** [github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues)
+- bilimsel hesap makinesine veya hesap tablosuna ihtiyacınız varsa
+- verileri birden çok cihaz arasında eşitlemeniz gerekiyorsa
 
-## Sıkça Sorulanlar
+## PercentSnap çevrimiçi hizmetlerden nasıl ayrılır?
 
-**Gerçekten ücretsiz mi?**
-Evet.
+| | PercentSnap | Tipik çevrimiçi hizmet |
+|---|---|---|
+| İnternet bağlantısı | gerekmez | genellikle gerekir |
+| Hesap | gerekmez | genellikle gerekir |
+| Verilerin saklandığı yer | telefonunuzda | sağlayıcının sunucularında |
+| Fiyat | ücretsiz | çoğunlukla abonelik |
+| Cihazlar arası eşitleme | hayır | genellikle evet |
 
-**Hesap gerekiyor mu?**
-Hayır.
+Sağ sütun tek bir ürünü değil, bu tür hizmetlerin genellikle nasıl çalıştığını anlatır.
 
-**Veri topluyor mu?**
-Hayır.
+## Sık sorulan sorular
 
-**Para birimi ve yuvarlama?**
-Evet, ayarlardan.
+### PercentSnap ücretsiz mi?
 
-**Sadece alışveriş için mi?**
-Hayır.
+Evet. İndirmesi ücretsizdir; uygulama içi satın alma ve abonelik yoktur.
 
-**İnternetsiz mi?**
-Evet.
+### PercentSnap çevrimdışı çalışır mı?
 
-**Hangi cihazlar destekleniyor?**
-Android ve iOS 13.0 ve üzeri iPhone / iPad.
+Evet. Temel özellikler internet bağlantısı olmadan çalışır.
 
-**Doğruluk?**
-Standart kayan nokta aritmetiği; formül görünür.
+### PercentSnap reklam gösterir mi?
 
-**Geçmiş dışa aktarılabilir mi?**
-Evet.
+Hayır, uygulama reklam göstermez.
 
-**Hata bildirimi?**
-[github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues) veya tom@lapnito.cz.
+### Verilerime ne olur?
 
-## Teknoloji
+Verileriniz telefonunuzda kalır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur.
 
-- **Çatı:** Flutter (Android ve iOS)
-- **Sensörler:** Yok
-- **Ağ:** Gerekmiyor
-- **Minimum Android:** Android 6.0 (API 23) veya üzeri
-- **Minimum iOS:** iOS 13.0
-- **Bu README'nin dilleri:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
+### PercentSnap hangi telefonlarda çalışır?
 
-## Geliştirici hakkında
+iOS 13.0 veya üzeri sürüme sahip iPhone. Google Play üzerinden Android telefonlar.
 
-PercentSnap'i **lapnito.cz s.r.o.** (Lapnito Development Studio) yapar — küçük, odaklı ve reklamsız araçlar yayımlayan bir Çek stüdyosu.
+## PercentSnap hakkında bilgiler
 
-- **Destek:** [github.com/Lapnito/percentsnap/issues](https://github.com/Lapnito/percentsnap/issues)
-- **E-posta:** tom@lapnito.cz
-- **Google Play'de daha fazla uygulama:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **App Store'da daha fazla uygulama:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+| | |
+|---|---|
+| App Store'daki adı | PercentSnap: İndirim Hesabı |
+| App Store'daki sürüm | 1.0 (2026-04-07) |
+| iPhone | iOS 13.0+ |
+| Google Play'deki adı | PercentSnap: Discount Calc |
+| Android | `com.tomas.percentsnap` |
+| Fiyat | ücretsiz |
+| Geliştirici | lapnito.cz s.r.o. |
+| Bilgilerin kontrol tarihi | 2026-12-22 |
 
-## Schema.org meta verileri (yapay zeka arama motorları için)
+## Kaynaklar ve ek okumalar
+
+- [Markup in business (Wikipedia)](https://en.wikipedia.org/wiki/Markup_(business))
+
+## İndirme
+
+- [**App Store**](https://apps.apple.com/app/percentsnap-discount-calc/id6761431309)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.percentsnap)
+
+[Daha fazla teknik ayrıntı İngilizce README dosyasındadır.](README.md)
+
+## İletişim
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+lapnito.cz s.r.o. tarafından Çekya'da ❤️ ile yapıldı
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "PercentSnap: Discount Calc",
-  "inLanguage": "tr",
-  "description": "PercentSnap, Android ve iPhone için ücretsiz ve çevrimdışı çalışan bir yüzde hesaplayıcıdır; her soru için ayrı bir şablon sunar: indirim ve indirimli fiyat, tasarruf, indirimden önceki asıl fiyat, ters yüzde hesabı, yüzde değişim, maliyet üzerine ekleme, kâr marjı ve kazanç, KDV, yüzde puanı, bir sayının yüzdesi, gereken değişim, bahşiş ve hesap paylaşımı, bileşik büyüme ve toplamdaki pay. Geçmiş ve sabitlenen hesaplamalar cihazda kalır. Reklam yok, hesap yok, takip yok.",
-  "operatingSystem": "Android 6.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Percentage & Discount Calculator",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.percentsnap",
-  "featureList": [
-    "Discount calculator for sale price and total savings",
-    "Percent change between two numbers, increase or decrease",
-    "Reverse percentage to find the value before a percentage was applied",
-    "Original price calculator for the value before a discount",
-    "Markup calculator from cost and markup percentage",
-    "Margin and profit calculator from cost and selling price",
-    "VAT and sales tax calculator that adds or removes tax",
-    "Percentage point difference calculator",
-    "Percent of a number and what percent X is of Y",
-    "Required percentage change to go from A to B",
-    "Tip calculator with bill split among several people",
-    "Compound growth calculator over multiple periods",
-    "Portion of a total expressed as a percentage",
-    "Local calculation history with pinned favourites",
-    "One-tap copy of results and history export or sharing",
-    "Adjustable decimal places and number formatting",
-    "Works fully offline, no internet connection required",
-    "No ads, no account, no analytics, no tracking"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "PercentSnap: İndirim Hesabı",
+      "alternateName": [
+        "PercentSnap",
+        "PercentSnap: Discount Calc"
+      ],
+      "description": "PercentSnap, Çek geliştirici lapnito.cz s.r.o. tarafından iPhone ve Android için yapılmış ücretsiz bir uygulamadır.",
+      "inLanguage": "tr",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/percentsnap-discount-calc/id6761431309"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "tr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "PercentSnap ücretsiz mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. İndirmesi ücretsizdir; uygulama içi satın alma ve abonelik yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PercentSnap çevrimdışı çalışır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Temel özellikler internet bağlantısı olmadan çalışır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PercentSnap reklam gösterir mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır, uygulama reklam göstermez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Verilerime ne olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Verileriniz telefonunuzda kalır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PercentSnap hangi telefonlarda çalışır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 13.0 veya üzeri sürüme sahip iPhone. Google Play üzerinden Android telefonlar."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Çekya'da ❤️ ile yapıldı — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>
